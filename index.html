@@ -1,0 +1,3019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#160609">
+  <link rel="icon" href="data:,">
+  <title>Wedding Invitation — 25 December 2026</title>
+
+  <!-- Google Fonts: Cormorant Upright (Script/Display), Playfair Display (Serif), Lato (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:ital,wght@0,400;0,500;0,600;1,300;1,400;1,600&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN SYSTEM TOKENS (PHASE 1 STYLE DNA)
+       ========================================================================== */
+    :root {
+      /* Palette */
+      --void: #080305;
+      --abyss: #0A0305;
+      --midnight: #160609;
+      --burgundy-deep: #5C1010;
+      --burgundy-mid: #8B1A1A;
+      --ruby: #A52A25;
+      --gold-antique: #C49A55;
+      --gold-champagne: #D4B896;
+      --gold-warm: #D4A85A;
+      --gold-bright: #E5C98E;
+      --ivory: #F5EDD8;
+      --cream: #F7F0E6;
+      --text-gold: #C8A96E;
+      --text-soft: #F2E8D8;
+      --text-muted: #A89080;
+      --text-dark: #2A0A0A;
+
+      /* Typography */
+      --font-script: 'Cormorant Upright', Georgia, serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Spacing */
+      --space-xs: 0.5rem;
+      --space-sm: 1rem;
+      --space-md: 2rem;
+      --space-lg: 4rem;
+      --space-xl: 6rem;
+
+      /* Easing & Durations */
+      --ease-luxury: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --dur-fast: 300ms;
+      --dur-normal: 600ms;
+      --dur-slow: 1200ms;
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE ACCESSIBILITY
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      background-color: var(--void);
+      color: var(--text-soft);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-weight: 300;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--text-soft);
+      background-color: var(--void);
+      overflow-x: hidden;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.scroll-locked {
+      overflow: hidden;
+      height: 100vh;
+      touch-action: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button, a {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold-bright);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .is-hidden {
+      display: none !important;
+    }
+
+    /* ==========================================================================
+       3. SHARED COMPONENTS & TYPOGRAPHY
+       ========================================================================== */
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .section {
+      position: relative;
+      padding: 5.5rem 0;
+      overflow: hidden;
+    }
+
+    .section-eyebrow {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold-antique);
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-heading {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      line-height: 1.15;
+      color: var(--gold-warm);
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subheading {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin: 1.5rem auto;
+      max-width: 260px;
+    }
+
+    .ornament-divider::before,
+    .ornament-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(196, 154, 85, 0.55), transparent);
+    }
+
+    .ornament-divider span {
+      color: var(--gold-antique);
+      font-size: 0.75rem;
+      line-height: 1;
+    }
+
+    /* Pill-shaped Champagne Gold Buttons (min 48px touch target) */
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      min-height: 50px;
+      min-width: 220px;
+      padding: 0.85rem 2rem;
+      border: none;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold-champagne) 48%, var(--gold-antique) 100%);
+      color: var(--text-dark);
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(196, 154, 85, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      transition: transform var(--dur-fast) var(--ease-luxury),
+                  box-shadow var(--dur-fast) var(--ease-luxury),
+                  filter var(--dur-fast) var(--ease-luxury);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px) scale(1.02);
+      filter: brightness(1.06);
+      box-shadow: 0 10px 30px rgba(196, 154, 85, 0.4);
+    }
+
+    .btn-gold:active {
+      transform: translateY(0) scale(0.99);
+    }
+
+    .btn-ghost-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 46px;
+      padding: 0.65rem 1.5rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(212, 184, 150, 0.42);
+      background: rgba(22, 6, 9, 0.55);
+      backdrop-filter: blur(8px);
+      color: var(--gold-bright);
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background var(--dur-fast) var(--ease-luxury),
+                  border-color var(--dur-fast) var(--ease-luxury),
+                  transform var(--dur-fast) var(--ease-luxury);
+    }
+
+    .btn-ghost-gold:hover {
+      background: rgba(92, 16, 16, 0.65);
+      border-color: var(--gold-bright);
+      transform: translateY(-1px);
+    }
+
+    /* Scroll-triggered Reveal Classes */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.9s var(--ease-reveal), transform 0.9s var(--ease-reveal);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       4. OPENING CINEMATIC EXPERIENCE (STAGES 1–7)
+       ========================================================================== */
+    .opening-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 9000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 42%, #3D0B10 0%, #1A0508 55%, #080305 100%);
+      transition: opacity 1.3s var(--ease-luxury);
+    }
+
+    .opening-stage.is-fading-out {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Theatrical Crimson Velvet Curtains (3-Layer Noise + Vignette + Pleats + Gathering) */
+    .velvet-curtain {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      z-index: 5;
+      pointer-events: none;
+      background-image:
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.14'/%3E%3C/svg%3E"),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, transparent 15%, transparent 80%, rgba(0, 0, 0, 0.78) 100%),
+        repeating-linear-gradient(
+          90deg,
+          #3a0409 0px,
+          #7a0a14 14px,
+          #a3121f 24px,
+          #59060d 38px,
+          #290205 50px
+        );
+      background-blend-mode: overlay, multiply, normal;
+      box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.85), 0 0 45px rgba(0, 0, 0, 0.9);
+      transition: transform 1.6s cubic-bezier(0.25, 1, 0.5, 1), opacity 1.2s var(--ease-luxury);
+      will-change: transform;
+    }
+
+    .curtain-left {
+      left: 0;
+      border-right: 4px solid #d4af37;
+      transform-origin: left center;
+      transform: scaleX(1) skewY(0deg);
+    }
+
+    .curtain-right {
+      right: 0;
+      border-left: 4px solid #d4af37;
+      transform-origin: right center;
+      transform: scaleX(1) skewY(0deg);
+    }
+
+    /* Stage 1–3: Gather into rich pleated side drapes framing the glitter */
+    .opening-stage.curtains-framed .curtain-left {
+      transform: scaleX(0.18) skewY(-2deg);
+    }
+
+    .opening-stage.curtains-framed .curtain-right {
+      transform: scaleX(0.18) skewY(2deg);
+    }
+
+    /* Stage 5+: Gather tightly to the edges for the envelope reveal */
+    .opening-stage.curtains-open .curtain-left {
+      transform: scaleX(0.06) skewY(-3deg);
+    }
+
+    .opening-stage.curtains-open .curtain-right {
+      transform: scaleX(0.06) skewY(3deg);
+    }
+
+    .curtain-top-glow {
+      position: absolute;
+      top: -10%;
+      left: 10%;
+      right: 10%;
+      height: 35%;
+      z-index: 5;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 50% 0%, rgba(229, 201, 142, 0.16) 0%, transparent 70%);
+    }
+
+    /* Warm radial illumination behind particles & during dispersion */
+    .opening-glow {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 45%, rgba(229, 201, 142, 0.18) 0%, rgba(165, 42, 37, 0.12) 35%, transparent 70%);
+      opacity: 0.55;
+      transform: scale(0.92);
+      transition: transform 1.5s var(--ease-reveal), opacity 1.5s var(--ease-reveal);
+    }
+
+    .opening-stage[data-state="GLITTER_DISPERSION"] .opening-glow {
+      opacity: 1;
+      transform: scale(1.6);
+      background: radial-gradient(circle at 50% 50%, rgba(245, 237, 216, 0.42) 0%, rgba(212, 168, 90, 0.25) 32%, transparent 70%);
+    }
+
+    #glitter-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      touch-action: none;
+    }
+
+    /* Stage 2–3 Typography Overlay */
+    .opening-copy {
+      position: relative;
+      z-index: 7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      height: 100%;
+      max-width: 520px;
+      padding: clamp(3rem, 10vh, 5.5rem) 1.5rem clamp(2.5rem, 8vh, 4.5rem);
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .opening-top-text {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(0.875rem, 2.6vw, 1.05rem);
+      letter-spacing: 0.12em;
+      color: var(--gold-bright);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
+      opacity: 0;
+      transform: translateY(-12px);
+      transition: opacity 1s var(--ease-reveal), transform 1s var(--ease-reveal);
+    }
+
+    .opening-bottom-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .opening-main-script {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(2.4rem, 9vw, 3.8rem);
+      line-height: 1.1;
+      color: var(--gold-warm);
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.9), 0 0 30px rgba(212, 168, 90, 0.25);
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 1s var(--ease-reveal) 0.15s, transform 1s var(--ease-reveal) 0.15s;
+    }
+
+    .opening-sub-text {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      color: var(--text-soft);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 1s var(--ease-reveal) 0.35s, transform 1s var(--ease-reveal) 0.35s;
+    }
+
+    .opening-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+      pointer-events: auto;
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.9s var(--ease-reveal) 0.55s, transform 0.9s var(--ease-reveal) 0.55s;
+    }
+
+    .opening-stage.show-copy .opening-top-text,
+    .opening-stage.show-copy .opening-main-script,
+    .opening-stage.show-copy .opening-sub-text,
+    .opening-stage.show-copy .opening-actions {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .opening-stage.hide-copy .opening-top-text,
+    .opening-stage.hide-copy .opening-main-script,
+    .opening-stage.hide-copy .opening-sub-text,
+    .opening-stage.hide-copy .opening-actions {
+      opacity: 0;
+      transform: translateY(-10px);
+      transition: opacity 0.55s var(--ease-luxury), transform 0.55s var(--ease-luxury);
+      pointer-events: none;
+    }
+
+    /* Stage 5–6: Burgundy Damask Envelope & Ivory Letter */
+    .envelope-scene {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      perspective: 1400px;
+      pointer-events: none;
+      opacity: 0;
+      transform: scale(0.9) translateY(24px);
+      transition: opacity 0.8s var(--ease-reveal), transform 0.8s var(--ease-reveal);
+    }
+
+    .envelope-scene.is-visible {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+
+    .envelope-scene.is-transitioning-hero {
+      opacity: 0;
+      transform: scale(1.06) translateY(-18px);
+      transition: opacity 1.1s var(--ease-luxury), transform 1.1s var(--ease-luxury);
+    }
+
+    .envelope-wrapper {
+      position: relative;
+      width: min(88vw, 390px);
+      height: min(58vw, 260px);
+      transform-style: preserve-3d;
+      filter: drop-shadow(0 28px 50px rgba(0, 0, 0, 0.85));
+    }
+
+    /* Damask pattern via pure CSS layered gradients */
+    .envelope-back {
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      background-color: #4A0C11;
+      background-image:
+        radial-gradient(circle at 50% 50%, rgba(196, 154, 85, 0.12) 0%, transparent 65%),
+        repeating-linear-gradient(45deg, rgba(196, 154, 85, 0.05) 0 12px, transparent 12px 24px),
+        repeating-linear-gradient(-45deg, rgba(196, 154, 85, 0.05) 0 12px, transparent 12px 24px);
+      border: 1px solid rgba(196, 154, 85, 0.38);
+      box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Inner Ivory Letter — sits cleanly inside pocket before rising */
+    .envelope-letter {
+      position: absolute;
+      left: 6%;
+      right: 6%;
+      bottom: 7%;
+      height: 86%;
+      z-index: 2;
+      padding: 1.25rem 1rem;
+      border-radius: 6px;
+      background: radial-gradient(circle at 50% 25%, #FFFDF8 0%, var(--ivory) 70%, #EADBC0 100%);
+      border: 1px solid rgba(196, 154, 85, 0.45);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45), 0 0 36px rgba(229, 201, 142, 0.25);
+      color: var(--text-dark);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      transform: translateY(0);
+      opacity: 0;
+      transition: transform 1.15s var(--ease-reveal), opacity 0.6s var(--ease-luxury);
+    }
+
+    .envelope-scene.is-opening .envelope-letter {
+      opacity: 1;
+    }
+
+    .envelope-scene.is-letter-risen .envelope-letter {
+      opacity: 1;
+      transform: translateY(-56%);
+      z-index: 5;
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.65), 0 0 55px rgba(229, 201, 142, 0.4);
+    }
+
+    .letter-inner-frame {
+      width: 100%;
+      height: 100%;
+      border: 1px solid rgba(196, 154, 85, 0.45);
+      padding: 1rem 0.75rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+    }
+
+    .letter-eyebrow,
+    .letter-title,
+    .letter-date {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.8s var(--ease-reveal), transform 0.8s var(--ease-reveal);
+    }
+
+    .envelope-scene.is-letter-text-visible .letter-eyebrow {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0.05s;
+    }
+
+    .envelope-scene.is-letter-text-visible .letter-title {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0.22s;
+    }
+
+    .envelope-scene.is-letter-text-visible .letter-date {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0.4s;
+    }
+
+    .letter-eyebrow {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--burgundy-mid);
+    }
+
+    .letter-title {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: clamp(1.75rem, 6vw, 2.35rem);
+      line-height: 1.15;
+      color: var(--burgundy-deep);
+    }
+
+    .letter-date {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #7A5826;
+      margin-top: 0.25rem;
+    }
+
+    /* Envelope Front Pocket (covers lower half of letter before rise) */
+    .envelope-front {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      border-radius: 10px;
+      background: linear-gradient(165deg, #631117 0%, #44090E 65%, #32060A 100%);
+      clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%);
+      border-bottom: 1px solid rgba(196, 154, 85, 0.35);
+      box-shadow: inset 0 10px 25px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Envelope Top Flap */
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 58%;
+      z-index: 4;
+      transform-origin: top center;
+      transform: rotateX(0deg);
+      transition: transform 0.8s var(--ease-luxury), z-index 0s linear 0.35s;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      background: linear-gradient(180deg, #6E141B 0%, #4C0C11 100%);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .envelope-flap::after {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-top: 1px solid rgba(212, 168, 90, 0.45);
+      background: repeating-linear-gradient(45deg, rgba(196, 154, 85, 0.06) 0 10px, transparent 10px 20px);
+    }
+
+    .envelope-scene.is-opening .envelope-flap {
+      transform: rotateX(175deg);
+      z-index: 1;
+    }
+
+    /* Gold Wax Seal */
+    .wax-seal {
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      width: 54px;
+      height: 54px;
+      z-index: 6;
+      transform: translate(-50%, -50%) scale(1);
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #F2DBAD 0%, #C49A55 55%, #8A642B 100%);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6), inset 0 2px 4px rgba(255, 255, 255, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #4A0C11;
+      font-family: var(--font-script);
+      font-size: 1.35rem;
+      transition: opacity 0.45s var(--ease-luxury), transform 0.45s var(--ease-luxury);
+    }
+
+    .envelope-scene.is-opening .wax-seal {
+      opacity: 0;
+      transform: translate(-50%, -65%) scale(0.75);
+    }
+
+    /* ==========================================================================
+       5. HERO SECTION
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5rem 1.25rem;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(139, 26, 26, 0.28) 0%, rgba(22, 6, 9, 0.92) 55%, var(--void) 100%);
+    }
+
+    .hero-parallax-glow {
+      position: absolute;
+      top: 15%;
+      left: 50%;
+      width: min(90vw, 640px);
+      height: min(90vw, 640px);
+      transform: translate(-50%, 0);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(212, 168, 90, 0.12) 0%, transparent 65%);
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .hero-frame {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      width: 100%;
+      padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 5vw, 3.5rem);
+      border: 1px solid rgba(196, 154, 85, 0.28);
+      outline: 1px solid rgba(196, 154, 85, 0.14);
+      outline-offset: 10px;
+      background: rgba(16, 4, 7, 0.55);
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-stagger {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.9s var(--ease-reveal), transform 0.9s var(--ease-reveal);
+    }
+
+    .hero.is-entered .hero-stagger {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero.is-entered .hero-stagger:nth-child(1) { transition-delay: 0.1s; }
+    .hero.is-entered .hero-stagger:nth-child(2) { transition-delay: 0.25s; }
+    .hero.is-entered .hero-stagger:nth-child(3) { transition-delay: 0.42s; }
+    .hero.is-entered .hero-stagger:nth-child(4) { transition-delay: 0.58s; }
+    .hero.is-entered .hero-stagger:nth-child(5) { transition-delay: 0.72s; }
+    .hero.is-entered .hero-stagger:nth-child(6) { transition-delay: 0.88s; }
+
+    .hero-blessing {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.95rem;
+      letter-spacing: 0.12em;
+      color: var(--gold-bright);
+      margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold-antique);
+      margin-bottom: 1rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(2.85rem, 9vw, 5.25rem);
+      line-height: 1.08;
+      color: var(--gold-warm);
+      text-shadow: 0 4px 28px rgba(0, 0, 0, 0.7);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-date {
+      font-family: var(--font-serif);
+      font-size: clamp(1.1rem, 3vw, 1.45rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-reception-note {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 2.25rem;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 1.75rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--gold-antique);
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      text-decoration: none;
+      opacity: 0;
+      transition: opacity 0.9s var(--ease-reveal) 1.05s;
+    }
+
+    .hero.is-entered .scroll-indicator {
+      opacity: 0.85;
+    }
+
+    .scroll-chevron {
+      width: 14px;
+      height: 14px;
+      border-right: 1.5px solid var(--gold-antique);
+      border-bottom: 1.5px solid var(--gold-antique);
+      transform: rotate(45deg);
+      animation: floatChevron 2.2s ease-in-out infinite;
+    }
+
+    @keyframes floatChevron {
+      0%, 100% { transform: translateY(0) rotate(45deg); opacity: 0.5; }
+      50% { transform: translateY(6px) rotate(45deg); opacity: 1; }
+    }
+
+    /* ==========================================================================
+       6. COUPLE SECTION
+       ========================================================================== */
+    .couple-section {
+      background: linear-gradient(180deg, var(--void) 0%, var(--midnight) 100%);
+    }
+
+    .couple-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .couple-grid {
+        grid-template-columns: 1fr auto 1fr;
+      }
+    }
+
+    .couple-card {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-radius: 16px;
+      background: rgba(22, 6, 9, 0.72);
+      border: 1px solid rgba(196, 154, 85, 0.22);
+    }
+
+    .couple-portrait-wrap {
+      width: 180px;
+      height: 180px;
+      margin: 0 auto 1.5rem;
+      border-radius: 50%;
+      padding: 5px;
+      border: 1px solid var(--gold-antique);
+      overflow: hidden;
+      transform: scale(0.92);
+      opacity: 0;
+      transition: transform 1s var(--ease-reveal), opacity 1s var(--ease-reveal);
+    }
+
+    .couple-card.is-visible .couple-portrait-wrap {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    .couple-portrait {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .couple-role {
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-antique);
+      margin-bottom: 0.35rem;
+    }
+
+    .couple-name {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 2.25rem;
+      color: var(--gold-bright);
+      margin-bottom: 0.75rem;
+    }
+
+    .couple-bio {
+      font-size: 1rem;
+      color: var(--text-soft);
+      max-width: 34ch;
+      margin: 0 auto;
+    }
+
+    .couple-connector {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 2.75rem;
+      color: var(--gold-warm);
+      animation: pulseGold 4s ease-in-out infinite;
+    }
+
+    @keyframes pulseGold {
+      0%, 100% { opacity: 0.65; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+
+    /* ==========================================================================
+       7. COUNTDOWN SECTION
+       ========================================================================== */
+    .countdown-section {
+      background: radial-gradient(circle at 50% 50%, rgba(92, 16, 16, 0.26) 0%, var(--midnight) 70%);
+      border-top: 1px solid rgba(196, 154, 85, 0.14);
+      border-bottom: 1px solid rgba(196, 154, 85, 0.14);
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 640px) {
+      .countdown-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.25rem;
+      }
+    }
+
+    .countdown-tile {
+      padding: 1.5rem 1rem;
+      border-radius: 14px;
+      text-align: center;
+      background: rgba(10, 3, 5, 0.78);
+      border: 1px solid rgba(196, 154, 85, 0.28);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .countdown-value {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 500;
+      line-height: 1.1;
+      color: var(--gold-bright);
+      transition: transform 0.25s var(--ease-luxury), opacity 0.25s var(--ease-luxury);
+    }
+
+    .countdown-label {
+      margin-top: 0.5rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .countdown-status-note {
+      margin-top: 2rem;
+      text-align: center;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--gold-champagne);
+    }
+
+    /* ==========================================================================
+       8. EVENT TIMELINE SECTION (WARM CREAM & IVORY — SCREENSHOT 1)
+       ========================================================================== */
+    .timeline-section {
+      background: linear-gradient(180deg, var(--cream) 0%, var(--ivory) 100%);
+      color: var(--text-dark);
+    }
+
+    .timeline-section .section-eyebrow {
+      color: #8A642B;
+    }
+
+    .timeline-section .section-heading {
+      color: #9A6E2A;
+    }
+
+    .timeline-section .section-subheading {
+      color: #5C3A3A;
+    }
+
+    .timeline-list {
+      position: relative;
+      max-width: 760px;
+      margin: 0 auto;
+      padding-left: 1.75rem;
+    }
+
+    .timeline-list::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 0.5rem;
+      bottom: 0.5rem;
+      width: 1px;
+      background: linear-gradient(180deg, transparent, rgba(184, 137, 58, 0.65) 10%, rgba(184, 137, 58, 0.65) 90%, transparent);
+    }
+
+    .timeline-entry {
+      position: relative;
+      padding: 1.75rem 0 2rem 1.25rem;
+      border-bottom: 1px solid rgba(184, 137, 58, 0.28);
+    }
+
+    .timeline-entry:last-child {
+      border-bottom: none;
+    }
+
+    .timeline-entry::before {
+      content: "◆";
+      position: absolute;
+      left: -1.68rem;
+      top: 2rem;
+      font-size: 0.85rem;
+      color: #B8893A;
+      background: var(--cream);
+      padding: 2px 0;
+    }
+
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+    }
+
+    @media (min-width: 640px) {
+      .timeline-grid {
+        grid-template-columns: 200px 1fr;
+        gap: 2rem;
+      }
+    }
+
+    .timeline-when {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.7s var(--ease-reveal), transform 0.7s var(--ease-reveal);
+    }
+
+    .timeline-what {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.8s var(--ease-reveal) 0.18s, transform 0.8s var(--ease-reveal) 0.18s;
+    }
+
+    .timeline-entry.is-visible .timeline-when,
+    .timeline-entry.is-visible .timeline-what {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .timeline-date {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #5C1010;
+    }
+
+    .timeline-day {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1rem;
+      color: #7A5826;
+    }
+
+    .timeline-time {
+      margin-top: 0.25rem;
+      font-size: 0.95rem;
+      font-weight: 400;
+      color: var(--text-dark);
+    }
+
+    .timeline-title {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 2.35rem;
+      line-height: 1.1;
+      color: #9A6E2A;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-detail {
+      font-size: 1rem;
+      color: #3A1A1A;
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.15rem;
+    }
+
+    .btn-cream-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.55rem 1.35rem;
+      border-radius: 9999px;
+      border: 1px solid #9A6E2A;
+      color: #5C1010;
+      background: transparent;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background var(--dur-fast) var(--ease-luxury), color var(--dur-fast) var(--ease-luxury);
+    }
+
+    .btn-cream-outline:hover {
+      background: #9A6E2A;
+      color: #FFFDF8;
+    }
+
+    /* ==========================================================================
+       9. VENUE SECTION (TRUE BLACK — SCREENSHOT 2)
+       ========================================================================== */
+    .venue-section {
+      background-color: var(--abyss);
+    }
+
+    .venue-layout {
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .venue-name {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 5vw, 2.75rem);
+      color: var(--gold-antique);
+      margin-bottom: 0.5rem;
+    }
+
+    .venue-address {
+      font-size: 1rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+
+    .venue-map-card {
+      margin: 2rem auto;
+      padding: 1.5rem;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #EDE2CE 0%, #DFCFAF 100%);
+      color: var(--text-dark);
+      border: 1px solid rgba(196, 154, 85, 0.45);
+      box-shadow: inset 0 2px 18px rgba(92, 16, 16, 0.18), 0 18px 40px rgba(0, 0, 0, 0.7);
+      transform: translateY(20px);
+      opacity: 0;
+      transition: transform 0.9s var(--ease-reveal) 0.2s, opacity 0.9s var(--ease-reveal) 0.2s;
+    }
+
+    .venue-section.is-visible .venue-map-card {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .venue-notes-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin: 2.25rem 0;
+      text-align: left;
+    }
+
+    @media (min-width: 640px) {
+      .venue-notes-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .venue-note-title {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 1.6rem;
+      color: var(--gold-antique);
+      margin-bottom: 0.25rem;
+    }
+
+    .venue-note-body {
+      font-size: 1rem;
+      color: var(--text-soft);
+    }
+
+    .venue-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    /* ==========================================================================
+       10. DRESS CODE SECTION (BURGUNDY SATIN — SCREENSHOT 4)
+       ========================================================================== */
+    .dresscode-section {
+      position: relative;
+      min-height: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 30% 20%, rgba(165, 42, 37, 0.55) 0%, transparent 55%),
+        radial-gradient(ellipse at 75% 75%, rgba(139, 26, 26, 0.6) 0%, transparent 50%),
+        linear-gradient(125deg, #220408 0%, #5C1010 28%, #2B060A 52%, #6E1318 76%, #180306 100%);
+    }
+
+    .satin-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(110deg, transparent 25%, rgba(229, 201, 142, 0.08) 48%, rgba(255, 248, 231, 0.04) 52%, transparent 75%);
+      background-size: 200% 200%;
+      animation: satinSweep 14s ease-in-out infinite;
+    }
+
+    @keyframes satinSweep {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    .dresscode-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+      padding: 2.5rem 1.5rem;
+    }
+
+    .dresscode-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.25rem, 3.5vw, 1.75rem);
+      color: var(--gold-bright);
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
+    }
+
+    /* ==========================================================================
+       11. GALLERY & LIGHTBOX
+       ========================================================================== */
+    .gallery-section {
+      background: var(--midnight);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      perspective: 1200px;
+    }
+
+    @media (min-width: 640px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gallery-card.is-featured {
+        grid-column: span 2;
+        aspect-ratio: 16 / 9;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .gallery-card.is-featured {
+        grid-column: span 3;
+        aspect-ratio: 21 / 9;
+      }
+    }
+
+    .gallery-card {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(196, 154, 85, 0.34);
+      background: #0A0305;
+      padding: 0;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      transform: translateY(48px) scale(0.92) rotateX(7deg);
+      transition: opacity 0.9s var(--ease-reveal),
+                  transform 0.95s var(--ease-reveal),
+                  box-shadow 0.45s var(--ease-luxury),
+                  border-color 0.45s var(--ease-luxury);
+      will-change: transform, opacity;
+    }
+
+    .gallery-card.is-visible {
+      opacity: 1;
+      transform: translateY(var(--parallax-y, 0px)) scale(1) rotateX(0deg);
+    }
+
+    .gallery-card:hover {
+      border-color: var(--gold-bright);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.78), 0 0 28px rgba(212, 168, 90, 0.25);
+    }
+
+    .gallery-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 55%, rgba(16, 4, 7, 0.65) 100%);
+      opacity: 0.65;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+
+    .gallery-card:hover::after {
+      opacity: 0.25;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transition: transform 0.85s var(--ease-luxury);
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 9500;
+      background: rgba(8, 3, 5, 0.96);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s var(--ease-luxury);
+    }
+
+    .lightbox.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-img {
+      max-width: 90vw;
+      max-height: 82vh;
+      object-fit: contain;
+      border-radius: 8px;
+      border: 1px solid rgba(196, 154, 85, 0.35);
+    }
+
+    .lightbox-btn {
+      position: absolute;
+      min-width: 48px;
+      min-height: 48px;
+      border-radius: 50%;
+      border: 1px solid rgba(212, 184, 150, 0.45);
+      background: rgba(22, 6, 9, 0.8);
+      color: var(--gold-bright);
+      font-size: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-close { top: 1.25rem; right: 1.25rem; }
+    .lightbox-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+    .lightbox-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+
+    .lightbox-counter {
+      position: absolute;
+      bottom: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.875rem;
+      letter-spacing: 0.16em;
+      color: var(--gold-champagne);
+    }
+
+    /* ==========================================================================
+       12. FOOTER & WISH LANTERNS
+       ========================================================================== */
+    .footer-section {
+      position: relative;
+      padding: 5rem 1.25rem 3.5rem;
+      text-align: center;
+      background: linear-gradient(180deg, var(--midnight) 0%, var(--void) 100%);
+      border-top: 1px solid rgba(196, 154, 85, 0.18);
+      overflow: hidden;
+    }
+
+    .footer-names {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: clamp(2.25rem, 7vw, 3.5rem);
+      color: var(--gold-warm);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-meta {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-message {
+      max-width: 52ch;
+      margin: 0 auto 2rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--text-soft);
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .lantern-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 8000;
+      overflow: hidden;
+    }
+
+    .wish-lantern {
+      position: absolute;
+      bottom: -80px;
+      width: 44px;
+      height: 60px;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    @keyframes riseLantern1 {
+      0% { transform: translate(0, 0) scale(0.8); opacity: 0; }
+      12% { opacity: 0.95; }
+      60% { transform: translate(-28px, -65vh) scale(1); opacity: 0.9; }
+      100% { transform: translate(18px, -112vh) scale(0.7); opacity: 0; }
+    }
+
+    @keyframes riseLantern2 {
+      0% { transform: translate(0, 0) scale(0.9); opacity: 0; }
+      15% { opacity: 1; }
+      55% { transform: translate(34px, -60vh) scale(1.05); opacity: 0.92; }
+      100% { transform: translate(-15px, -115vh) scale(0.72); opacity: 0; }
+    }
+
+    @keyframes riseLantern3 {
+      0% { transform: translate(0, 0) scale(0.75); opacity: 0; }
+      15% { opacity: 0.9; }
+      50% { transform: translate(-18px, -55vh) scale(0.95); opacity: 0.85; }
+      100% { transform: translate(26px, -110vh) scale(0.65); opacity: 0; }
+    }
+
+    /* ==========================================================================
+       13. SIGNATURE EFFECTS (AIRPLANE, PETALS, CURSOR GLOW, TAP RIPPLE)
+       ========================================================================== */
+    .airplane-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 40;
+      opacity: 0.55;
+    }
+
+    .petals-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 35;
+      overflow: hidden;
+    }
+
+    .rose-petal {
+      position: absolute;
+      top: -24px;
+      width: 12px;
+      height: 16px;
+      border-radius: 80% 0 80% 20%;
+      background: radial-gradient(circle at 30% 30%, #A52A25, #4A0C11);
+      opacity: 0.55;
+      animation: fallPetal linear infinite;
+    }
+
+    .rose-petal.is-gold {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #FFF8E7, #C49A55);
+      opacity: 0.45;
+    }
+
+    @keyframes fallPetal {
+      0% { transform: translate3d(0, -10vh, 0) rotate(0deg); }
+      100% { transform: translate3d(60px, 110vh, 0) rotate(320deg); }
+    }
+
+    .ambient-glitter-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 60;
+    }
+
+    body.motion-paused .ambient-glitter-canvas {
+      display: none !important;
+    }
+
+    .cursor-glow {
+      position: fixed;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 30;
+      background: radial-gradient(circle, rgba(212, 168, 90, 0.14) 0%, transparent 70%);
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .cursor-glow.is-active { opacity: 1; }
+    }
+
+    .tap-ripple {
+      position: fixed;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(229, 201, 142, 0.75);
+      pointer-events: none;
+      z-index: 8500;
+      transform: translate(-50%, -50%) scale(0.4);
+      animation: tapRippleAnim 0.65s var(--ease-reveal) forwards;
+    }
+
+    @keyframes tapRippleAnim {
+      to {
+        transform: translate(-50%, -50%) scale(4.5);
+        opacity: 0;
+      }
+    }
+
+    /* Motion Pause Control */
+    .motion-toggle {
+      position: fixed;
+      bottom: 1rem;
+      right: 1rem;
+      z-index: 500;
+      min-height: 44px;
+      padding: 0.45rem 0.95rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(196, 154, 85, 0.35);
+      background: rgba(16, 4, 7, 0.82);
+      backdrop-filter: blur(8px);
+      color: var(--gold-champagne);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+    }
+
+    body.motion-paused .rose-petal,
+    body.motion-paused .satin-sheen,
+    body.motion-paused .scroll-chevron,
+    body.motion-paused .couple-connector {
+      animation-play-state: paused !important;
+    }
+
+    body.motion-paused .petals-layer,
+    body.motion-paused .cursor-glow {
+      display: none !important;
+    }
+
+    /* ==========================================================================
+       14. ACCESSIBILITY & MOTION CONTROL
+       ========================================================================== */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body class="scroll-locked">
+
+  <!-- ========================================================================
+       OPENING CINEMATIC SEQUENCE (STAGES 1–7)
+       ======================================================================== -->
+  <div id="opening-stage" class="opening-stage" data-state="INITIALIZING" role="dialog" aria-modal="true" aria-label="Interactive Wedding Invitation Reveal">
+    <div class="opening-glow" aria-hidden="true"></div>
+    <canvas id="glitter-canvas" aria-hidden="true"></canvas>
+    <div class="velvet-curtain curtain-left" aria-hidden="true"></div>
+    <div class="velvet-curtain curtain-right" aria-hidden="true"></div>
+    <div class="curtain-top-glow" aria-hidden="true"></div>
+
+    <div class="opening-copy">
+      <p class="opening-top-text">An invitation is hiding under the glitter</p>
+
+      <div class="opening-bottom-group">
+        <h2 class="opening-main-script">Blow on the glitter</h2>
+        <p class="opening-sub-text">your gentle breath is enough</p>
+
+        <div class="opening-actions">
+          <button type="button" id="btn-reveal-invite" class="btn-gold">
+            Reveal the Invitation
+          </button>
+          <button type="button" id="btn-mic-blow" class="btn-ghost-gold">
+            Use Microphone
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stage 5–6: Burgundy Damask Envelope & Ivory Letter -->
+    <div id="envelope-scene" class="envelope-scene" aria-hidden="true">
+      <div class="envelope-wrapper">
+        <div class="envelope-back"></div>
+
+        <div class="envelope-letter">
+          <div class="letter-inner-frame">
+            <p class="letter-eyebrow" id="letter-eyebrow">Together in Celebration</p>
+            <h3 class="letter-title" id="letter-title">Wedding Invitation</h3>
+            <p class="letter-date" id="letter-date">25 December 2026 · Friday</p>
+          </div>
+        </div>
+
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <div class="wax-seal" aria-hidden="true">✦</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SIGNATURE AMBIENT LAYERS (ABOVE PAGES)
+       ======================================================================== -->
+  <canvas id="ambient-glitter-canvas" class="ambient-glitter-canvas" aria-hidden="true"></canvas>
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+  <div id="petals-layer" class="petals-layer" aria-hidden="true"></div>
+  <div id="lantern-layer" class="lantern-layer" aria-hidden="true"></div>
+
+  <!-- S-Shaped Scroll Paper Airplane -->
+  <svg class="airplane-layer" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+    <path id="airplane-flight-path"
+          d="M 100,110 C 420,40 820,240 600,410 C 380,580 860,720 1080,690"
+          fill="none"
+          stroke="rgba(212, 168, 90, 0.32)"
+          stroke-width="1.5"
+          stroke-dasharray="6 9" />
+    <g id="paper-airplane" transform="translate(100,110)">
+      <polygon points="0,-9 24,0 0,9 6,0" fill="none" stroke="#E5C98E" stroke-width="1.5" stroke-linejoin="round"/>
+      <line x1="6" y1="0" x2="24" y2="0" stroke="#C49A55" stroke-width="1"/>
+    </g>
+  </svg>
+
+  <!-- ========================================================================
+       MAIN INVITATION CONTENT
+       ======================================================================== -->
+  <main id="main-content">
+
+    <!-- A. HERO SECTION -->
+    <section id="hero" class="hero" aria-label="Wedding Invitation Hero">
+      <div id="hero-parallax-glow" class="hero-parallax-glow" aria-hidden="true"></div>
+
+      <div class="hero-frame">
+        <p id="hero-blessing" class="hero-blessing hero-stagger is-hidden"></p>
+        <p class="hero-subtitle hero-stagger">Wedding Invitation</p>
+        <h1 id="hero-names" class="hero-title hero-stagger">Save the Date</h1>
+        <p class="hero-date hero-stagger">25 December 2026 · Friday</p>
+        <p class="hero-reception-note hero-stagger">Reception · 27 December 2026 · Sunday</p>
+
+        <div class="hero-stagger">
+          <button type="button" id="btn-save-date" class="btn-gold">Save the Date</button>
+        </div>
+      </div>
+
+      <a href="#countdown" class="scroll-indicator" aria-label="Scroll to wedding details">
+        <span>Scroll</span>
+        <span class="scroll-chevron" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- B. COUPLE SECTION (Visible when couple details are supplied) -->
+    <section id="couple" class="section couple-section is-hidden" aria-label="The Couple">
+      <div class="container">
+        <p class="section-eyebrow">The Couple</p>
+        <h2 class="section-heading">Two Hearts, One Promise</h2>
+        <div class="ornament-divider" aria-hidden="true"><span>◆</span></div>
+
+        <div class="couple-grid">
+          <article id="bride-card" class="couple-card reveal-item is-hidden">
+            <div class="couple-portrait-wrap is-hidden" id="bride-portrait-wrap">
+              <img id="bride-portrait" class="couple-portrait" src="" alt="Bride portrait">
+            </div>
+            <p class="couple-role">The Bride</p>
+            <h3 id="bride-name" class="couple-name"></h3>
+            <p id="bride-bio" class="couple-bio is-hidden"></p>
+          </article>
+
+          <div class="couple-connector" aria-hidden="true">&amp;</div>
+
+          <article id="groom-card" class="couple-card reveal-item is-hidden">
+            <div class="couple-portrait-wrap is-hidden" id="groom-portrait-wrap">
+              <img id="groom-portrait" class="couple-portrait" src="" alt="Groom portrait">
+            </div>
+            <p class="couple-role">The Groom</p>
+            <h3 id="groom-name" class="couple-name"></h3>
+            <p id="groom-bio" class="couple-bio is-hidden"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. LIVE COUNTDOWN SECTION (IST +05:30) -->
+    <section id="countdown" class="section countdown-section" aria-label="Wedding Countdown">
+      <div class="container">
+        <p class="section-eyebrow">Counting Every Moment</p>
+        <h2 class="section-heading">Until We Celebrate</h2>
+        <div class="ornament-divider" aria-hidden="true"><span>◆</span></div>
+
+        <div id="countdown-grid" class="countdown-grid reveal-item">
+          <div class="countdown-tile">
+            <div id="cd-days" class="countdown-value">--</div>
+            <div class="countdown-label">Days</div>
+          </div>
+          <div class="countdown-tile">
+            <div id="cd-hours" class="countdown-value">--</div>
+            <div class="countdown-label">Hours</div>
+          </div>
+          <div class="countdown-tile">
+            <div id="cd-minutes" class="countdown-value">--</div>
+            <div class="countdown-label">Minutes</div>
+          </div>
+          <div class="countdown-tile">
+            <div id="cd-seconds" class="countdown-value">--</div>
+            <div class="countdown-label">Seconds</div>
+          </div>
+        </div>
+
+        <p id="countdown-status" class="countdown-status-note reveal-item">
+          25 December 2026 (IST) · Countdown activates once the ceremony time is confirmed.
+        </p>
+      </div>
+    </section>
+
+    <!-- D. EVENT TIMELINE SECTION (WARM CREAM & IVORY — SCREENSHOT 1) -->
+    <section id="events" class="section timeline-section" aria-label="Event Timeline">
+      <div class="container">
+        <p class="section-eyebrow">Schedule of Celebrations</p>
+        <h2 class="section-heading">The Celebrations</h2>
+        <p class="section-subheading">Two cherished days of togetherness</p>
+
+        <div class="timeline-list">
+          <!-- Confirmed Event 1: Wedding -->
+          <article class="timeline-entry reveal-item" id="event-wedding">
+            <div class="timeline-grid">
+              <div class="timeline-when">
+                <p class="timeline-date">25 December 2026</p>
+                <p class="timeline-day">Friday</p>
+                <p class="timeline-time is-hidden" id="wedding-time"></p>
+              </div>
+              <div class="timeline-what">
+                <h3 class="timeline-title">The Wedding</h3>
+                <p class="timeline-detail is-hidden" id="wedding-venue"></p>
+                <p class="timeline-detail is-hidden" id="wedding-address"></p>
+                <p class="timeline-detail is-hidden" id="wedding-dresscode"></p>
+                <div class="timeline-actions">
+                  <a id="wedding-directions" class="btn-cream-outline is-hidden" href="#" target="_blank" rel="noopener noreferrer">Get Directions</a>
+                  <button type="button" class="btn-cream-outline" data-ics-event="wedding">Add to Calendar</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Confirmed Event 2: Reception -->
+          <article class="timeline-entry reveal-item" id="event-reception">
+            <div class="timeline-grid">
+              <div class="timeline-when">
+                <p class="timeline-date">27 December 2026</p>
+                <p class="timeline-day">Sunday</p>
+                <p class="timeline-time is-hidden" id="reception-time"></p>
+              </div>
+              <div class="timeline-what">
+                <h3 class="timeline-title">The Reception</h3>
+                <p class="timeline-detail is-hidden" id="reception-venue"></p>
+                <p class="timeline-detail is-hidden" id="reception-address"></p>
+                <p class="timeline-detail is-hidden" id="reception-dresscode"></p>
+                <div class="timeline-actions">
+                  <a id="reception-directions" class="btn-cream-outline is-hidden" href="#" target="_blank" rel="noopener noreferrer">Get Directions</a>
+                  <button type="button" class="btn-cream-outline" data-ics-event="reception">Add to Calendar</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. VENUE SECTION (TRUE BLACK — SCREENSHOT 2; Hidden until venue supplied) -->
+    <section id="venue" class="section venue-section reveal-item is-hidden" aria-label="Venue Details">
+      <div class="container venue-layout">
+        <p class="section-eyebrow">The Venue</p>
+        <h2 id="venue-heading" class="venue-name"></h2>
+        <p id="venue-address-text" class="venue-address"></p>
+        <p id="venue-datetime-text" class="venue-address is-hidden"></p>
+
+        <div class="venue-map-card">
+          <svg viewBox="0 0 400 180" width="100%" height="180" aria-hidden="true">
+            <rect width="400" height="180" fill="#EADCC3" rx="8"/>
+            <path d="M0,45 L400,65 M0,120 L400,100 M95,0 L115,180 M275,0 L255,180" stroke="#C49A55" stroke-width="2" opacity="0.45"/>
+            <path d="M185,0 C195,70 175,115 210,180" stroke="#A52A25" stroke-width="2.5" stroke-dasharray="5 4" fill="none" opacity="0.5"/>
+            <circle cx="200" cy="84" r="14" fill="#64151D"/>
+            <circle cx="200" cy="84" r="5" fill="#E5C98E"/>
+          </svg>
+        </div>
+
+        <div id="venue-notes-grid" class="venue-notes-grid is-hidden">
+          <div id="venue-car-col" class="is-hidden">
+            <h3 class="venue-note-title">By car</h3>
+            <p id="venue-car-text" class="venue-note-body"></p>
+          </div>
+          <div id="venue-stay-col" class="is-hidden">
+            <h3 class="venue-note-title">Stay</h3>
+            <p id="venue-stay-text" class="venue-note-body"></p>
+          </div>
+        </div>
+
+        <div class="venue-cta-group">
+          <a id="venue-directions-btn" class="btn-gold is-hidden" href="#" target="_blank" rel="noopener noreferrer">Get Directions</a>
+          <button type="button" id="venue-calendar-btn" class="btn-ghost-gold">Add to Calendar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. DRESS CODE SECTION (BURGUNDY SATIN — SCREENSHOT 4) -->
+    <section id="dresscode" class="section dresscode-section is-hidden" aria-label="Dress Code">
+      <div class="satin-sheen" aria-hidden="true"></div>
+      <div class="dresscode-content reveal-item">
+        <p class="section-eyebrow">Attire &amp; Atmosphere</p>
+        <h2 class="section-heading">Dress Code</h2>
+        <div class="ornament-divider" aria-hidden="true"><span>◆</span></div>
+        <p id="dresscode-text" class="dresscode-quote"></p>
+      </div>
+    </section>
+
+    <!-- G. PHOTO GALLERY SECTION (Visible when supplied photos exist) -->
+    <section id="gallery" class="section gallery-section is-hidden" aria-label="Photo Gallery">
+      <div class="container">
+        <p class="section-eyebrow">Moments</p>
+        <h2 class="section-heading">Captured Memories</h2>
+        <div class="ornament-divider" aria-hidden="true"><span>◆</span></div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <button type="button" id="lightbox-close" class="lightbox-btn lightbox-close" aria-label="Close gallery">✕</button>
+    <button type="button" id="lightbox-prev" class="lightbox-btn lightbox-prev" aria-label="Previous photo">‹</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="Gallery photograph">
+    <button type="button" id="lightbox-next" class="lightbox-btn lightbox-next" aria-label="Next photo">›</button>
+    <div id="lightbox-counter" class="lightbox-counter">1 / 1</div>
+  </div>
+
+  <!-- H. FOOTER -->
+  <footer id="footer" class="footer-section" aria-label="Invitation Footer">
+    <div class="container reveal-item">
+      <h2 id="footer-names" class="footer-names">Wedding Invitation</h2>
+      <p id="footer-meta" class="footer-meta">25 December 2026 (Friday) · Reception 27 December 2026 (Sunday)</p>
+      <p id="footer-message" class="footer-message is-hidden"></p>
+
+      <div class="footer-actions">
+        <a id="btn-whatsapp-rsvp" class="btn-gold is-hidden" href="#" target="_blank" rel="noopener noreferrer">
+          Reply via WhatsApp
+        </a>
+        <button type="button" id="btn-wish-lantern" class="btn-ghost-gold">
+          Release a Wish Lantern
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent Motion Pause Control -->
+  <button type="button" id="btn-motion-toggle" class="motion-toggle" aria-pressed="false">
+    Pause Motion
+  </button>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ======================================================================
+         1. CONFIRMED WEDDING CONFIGURATION (NO INVENTED DATA)
+            Populate null fields once confirmed details are supplied.
+         ====================================================================== */
+      const WEDDING_CONFIG = window.__WEDDING_CONFIG_OVERRIDE__ || {
+        blessingLine: null,
+        couple: {
+          brideName: 'Nisha',
+          brideBio: null,
+          bridePhoto: 'images/Screenshot 2026-11-26 130342.png',
+          groomName: 'Harish',
+          groomBio: null,
+          groomPhoto: 'images/Screenshot 2026-11-26 130333.png'
+        },
+        wedding: {
+          dateDisplay: '25 December 2026',
+          dayDisplay: 'Friday',
+          timeDisplay: '10:00 AM',
+          isoDateTimeIST: '2026-12-25T10:00:00+05:30',
+          icsDate: '20261225',
+          venueName: 'Grand Palace Convention Hall (Location To Be Confirmed)',
+          venueAddress: 'Chennai, Tamil Nadu',
+          dressCode: 'Traditional Festive & Evening Attire',
+          mapsUrl: 'https://maps.google.com/?q=Chennai,Tamil+Nadu',
+          byCar: 'Valet parking will be available at the main entrance.',
+          stay: 'Nearby guest accommodation details will be updated once the venue is finalized.'
+        },
+        reception: {
+          dateDisplay: '27 December 2026',
+          dayDisplay: 'Sunday',
+          timeDisplay: '6:00 PM',
+          isoDateTimeIST: '2026-12-27T18:00:00+05:30',
+          icsDate: '20261227',
+          venueName: 'Grand Palace Convention Hall (Location To Be Confirmed)',
+          venueAddress: 'Chennai, Tamil Nadu',
+          dressCode: 'Evening Elegance',
+          mapsUrl: 'https://maps.google.com/?q=Chennai,Tamil+Nadu'
+        },
+        dressCodeBanner: null,
+        gallery: [
+          { src: 'images/Gemini_Generated_Image_tdx0j8tdx0j8tdx0.png', alt: 'Harish & Nisha together' },
+          { src: 'images/Screenshot 2026-11-26 130333.png', alt: 'Harish portrait' },
+          { src: 'images/Screenshot 2026-11-26 130342.png', alt: 'Nisha portrait' },
+          { src: 'images/Screenshot 2026-11-26 130406.png', alt: 'Harish with wedding garland' },
+          { src: 'images/Screenshot 2026-11-26 130414.png', alt: 'Harish & Nisha celebration moment' },
+          { src: 'images/Screenshot 2026-11-26 130421.png', alt: 'Harish & Nisha festive portrait' },
+          { src: 'images/Screenshot 2026-11-26 130426.png', alt: 'Harish & Nisha illustration' }
+        ],
+        footerMessage: null,
+        whatsappNumber: null
+      };
+
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let motionPaused = false;
+
+      /* ======================================================================
+         2. POPULATE CONFIRMED CONTENT & HIDE UNAVAILABLE FIELDS
+         ====================================================================== */
+      function hydrateContent() {
+        const { couple, wedding, reception, blessingLine, dressCodeBanner, gallery, footerMessage, whatsappNumber } = WEDDING_CONFIG;
+
+        const hasNames = Boolean(couple.brideName && couple.groomName);
+        const combinedNames = hasNames ? `${couple.groomName} & ${couple.brideName}` : 'Wedding Invitation';
+
+        if (hasNames) {
+          document.getElementById('hero-names').textContent = combinedNames;
+          document.getElementById('letter-title').textContent = combinedNames;
+          document.getElementById('footer-names').textContent = combinedNames;
+          document.title = `${combinedNames} — Wedding Invitation`;
+        }
+
+        if (blessingLine) {
+          const el = document.getElementById('hero-blessing');
+          el.textContent = blessingLine;
+          el.classList.remove('is-hidden');
+        }
+
+        // Couple Section
+        if (couple.brideName || couple.groomName) {
+          document.getElementById('couple').classList.remove('is-hidden');
+          if (couple.brideName) {
+            document.getElementById('bride-card').classList.remove('is-hidden');
+            document.getElementById('bride-name').textContent = couple.brideName;
+            if (couple.brideBio) {
+              const bio = document.getElementById('bride-bio');
+              bio.textContent = couple.brideBio;
+              bio.classList.remove('is-hidden');
+            }
+            if (couple.bridePhoto) {
+              document.getElementById('bride-portrait').src = couple.bridePhoto;
+              document.getElementById('bride-portrait-wrap').classList.remove('is-hidden');
+            }
+          }
+          if (couple.groomName) {
+            document.getElementById('groom-card').classList.remove('is-hidden');
+            document.getElementById('groom-name').textContent = couple.groomName;
+            if (couple.groomBio) {
+              const bio = document.getElementById('groom-bio');
+              bio.textContent = couple.groomBio;
+              bio.classList.remove('is-hidden');
+            }
+            if (couple.groomPhoto) {
+              document.getElementById('groom-portrait').src = couple.groomPhoto;
+              document.getElementById('groom-portrait-wrap').classList.remove('is-hidden');
+            }
+          }
+        }
+
+        // Event Timeline Details
+        function hydrateEvent(prefix, evt) {
+          if (evt.timeDisplay) {
+            const t = document.getElementById(`${prefix}-time`);
+            t.textContent = `${evt.timeDisplay} IST`;
+            t.classList.remove('is-hidden');
+          }
+          if (evt.venueName) {
+            const v = document.getElementById(`${prefix}-venue`);
+            v.textContent = evt.venueName;
+            v.classList.remove('is-hidden');
+          }
+          if (evt.venueAddress) {
+            const a = document.getElementById(`${prefix}-address`);
+            a.textContent = evt.venueAddress;
+            a.classList.remove('is-hidden');
+          }
+          if (evt.dressCode) {
+            const d = document.getElementById(`${prefix}-dresscode`);
+            d.textContent = `Dress Code: ${evt.dressCode}`;
+            d.classList.remove('is-hidden');
+          }
+          if (evt.mapsUrl) {
+            const m = document.getElementById(`${prefix}-directions`);
+            m.href = evt.mapsUrl;
+            m.classList.remove('is-hidden');
+          }
+        }
+        hydrateEvent('wedding', wedding);
+        hydrateEvent('reception', reception);
+
+        // Venue Section
+        if (wedding.venueName) {
+          document.getElementById('venue').classList.remove('is-hidden');
+          document.getElementById('venue-heading').textContent = wedding.venueName;
+          document.getElementById('venue-address-text').textContent = wedding.venueAddress || '';
+          if (wedding.timeDisplay) {
+            const dt = document.getElementById('venue-datetime-text');
+            dt.textContent = `${wedding.dateDisplay} (${wedding.dayDisplay}) · ${wedding.timeDisplay} IST`;
+            dt.classList.remove('is-hidden');
+          }
+          if (wedding.mapsUrl) {
+            const btn = document.getElementById('venue-directions-btn');
+            btn.href = wedding.mapsUrl;
+            btn.classList.remove('is-hidden');
+          }
+          if (wedding.byCar || wedding.stay) {
+            document.getElementById('venue-notes-grid').classList.remove('is-hidden');
+            if (wedding.byCar) {
+              document.getElementById('venue-car-col').classList.remove('is-hidden');
+              document.getElementById('venue-car-text').textContent = wedding.byCar;
+            }
+            if (wedding.stay) {
+              document.getElementById('venue-stay-col').classList.remove('is-hidden');
+              document.getElementById('venue-stay-text').textContent = wedding.stay;
+            }
+          }
+          document.getElementById('footer-meta').textContent =
+            `${wedding.dateDisplay} · ${wedding.venueName}`;
+        }
+
+        // Dress Code Section
+        if (dressCodeBanner || wedding.dressCode) {
+          document.getElementById('dresscode').classList.remove('is-hidden');
+          document.getElementById('dresscode-text').textContent = dressCodeBanner || wedding.dressCode;
+        }
+
+        // Gallery Section
+        if (Array.isArray(gallery) && gallery.length > 0) {
+          document.getElementById('gallery').classList.remove('is-hidden');
+          const grid = document.getElementById('gallery-grid');
+          gallery.forEach((item, index) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = index === 0 ? 'gallery-card is-featured reveal-item' : 'gallery-card reveal-item';
+            btn.style.transitionDelay = `${index * 110}ms`;
+            btn.setAttribute('aria-label', `Open photo ${index + 1} of ${gallery.length}`);
+            const img = document.createElement('img');
+            img.src = item.src;
+            img.alt = item.alt || `Wedding gallery photograph ${index + 1}`;
+            img.loading = 'lazy';
+            btn.appendChild(img);
+            btn.addEventListener('click', () => openLightbox(index));
+            grid.appendChild(btn);
+          });
+        }
+
+        // Footer Optional Fields
+        if (footerMessage) {
+          const fm = document.getElementById('footer-message');
+          fm.textContent = footerMessage;
+          fm.classList.remove('is-hidden');
+        }
+        if (whatsappNumber) {
+          const cleanPhone = String(whatsappNumber).replace(/[^\d]/g, '');
+          const rsvpBtn = document.getElementById('btn-whatsapp-rsvp');
+          rsvpBtn.href = `https://wa.me/${cleanPhone}?text=${encodeURIComponent('Hello! Confirming our RSVP for the wedding celebrations.')}`;
+          rsvpBtn.classList.remove('is-hidden');
+        }
+      }
+
+      /* ======================================================================
+         3. LIVE IST (+05:30) COUNTDOWN
+         ====================================================================== */
+      let countdownInterval = null;
+
+      function initCountdown() {
+        const targetISO = WEDDING_CONFIG.wedding.isoDateTimeIST;
+        const statusEl = document.getElementById('countdown-status');
+
+        if (!targetISO) {
+          // Strict Rule: never invent a wedding time or show a fake countdown
+          return;
+        }
+
+        const targetMs = new Date(targetISO).getTime();
+        if (Number.isNaN(targetMs)) return;
+
+        statusEl.textContent = `${WEDDING_CONFIG.wedding.dateDisplay} · ${WEDDING_CONFIG.wedding.timeDisplay || ''} IST (+05:30)`;
+
+        const dEl = document.getElementById('cd-days');
+        const hEl = document.getElementById('cd-hours');
+        const mEl = document.getElementById('cd-minutes');
+        const sEl = document.getElementById('cd-seconds');
+
+        function update() {
+          const diff = targetMs - Date.now();
+          if (diff <= 0) {
+            dEl.textContent = '00';
+            hEl.textContent = '00';
+            mEl.textContent = '00';
+            sEl.textContent = '00';
+            statusEl.textContent = 'Just Married ✦';
+            clearInterval(countdownInterval);
+            return;
+          }
+          const days = Math.floor(diff / 86400000);
+          const hours = Math.floor((diff % 86400000) / 3600000);
+          const mins = Math.floor((diff % 3600000) / 60000);
+          const secs = Math.floor((diff % 60000) / 1000);
+
+          dEl.textContent = String(days).padStart(2, '0');
+          hEl.textContent = String(hours).padStart(2, '0');
+          mEl.textContent = String(mins).padStart(2, '0');
+          sEl.textContent = String(secs).padStart(2, '0');
+        }
+
+        update();
+        countdownInterval = setInterval(update, 1000);
+      }
+
+      /* ======================================================================
+         4. ICS CALENDAR DOWNLOAD (BOTH CONFIRMED EVENTS)
+         ====================================================================== */
+      function formatICSDateTime(isoIST) {
+        const d = new Date(isoIST);
+        return d.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+      }
+
+      function buildVEvent(summary, evt) {
+        const lines = [
+          'BEGIN:VEVENT',
+          `UID:${evt.icsDate}-${summary.toLowerCase().replace(/\s+/g, '-')}@wedding-invite`,
+          `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').split('.')[0]}Z`
+        ];
+        if (evt.isoDateTimeIST) {
+          lines.push(`DTSTART:${formatICSDateTime(evt.isoDateTimeIST)}`);
+          const endMs = new Date(evt.isoDateTimeIST).getTime() + 4 * 3600000;
+          lines.push(`DTEND:${new Date(endMs).toISOString().replace(/[-:]/g, '').split('.')[0]}Z`);
+        } else {
+          // Confirmed date as all-day event when time is not yet confirmed
+          const nextDay = String(Number(evt.icsDate) + 1);
+          lines.push(`DTSTART;VALUE=DATE:${evt.icsDate}`);
+          lines.push(`DTEND;VALUE=DATE:${nextDay}`);
+        }
+        lines.push(`SUMMARY:${summary}`);
+        if (evt.venueName || evt.venueAddress) {
+          lines.push(`LOCATION:${[evt.venueName, evt.venueAddress].filter(Boolean).join(', ')}`);
+        }
+        lines.push('END:VEVENT');
+        return lines.join('\r\n');
+      }
+
+      function downloadICS(mode) {
+        const { couple, wedding, reception } = WEDDING_CONFIG;
+        const prefix = (couple.brideName && couple.groomName)
+          ? `${couple.brideName} & ${couple.groomName} — `
+          : '';
+
+        const events = [];
+        if (mode === 'all' || mode === 'wedding') {
+          events.push(buildVEvent(`${prefix}Wedding`, wedding));
+        }
+        if (mode === 'all' || mode === 'reception') {
+          events.push(buildVEvent(`${prefix}Reception`, reception));
+        }
+
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Luxury Wedding Invitation//EN',
+          'CALSCALE:GREGORIAN',
+          ...events,
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = mode === 'all' ? 'wedding-celebrations.ics' : `${mode}-2026.ics`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+      }
+
+      /* ======================================================================
+         5. CANVAS 2D THREE-LAYER GLITTER ENGINE
+         ====================================================================== */
+      class GlitterEngine {
+        constructor(canvas) {
+          this.canvas = canvas;
+          this.ctx = canvas.getContext('2d', { alpha: true });
+          this.particles = [];
+          this.rafId = null;
+          this.running = false;
+          this.dispersing = false;
+          this.dispersionOrigin = { x: 0.5, y: 0.5 };
+          this.lastTime = 0;
+          this.width = 0;
+          this.height = 0;
+          this.dpr = Math.min(window.devicePixelRatio || 1, 2);
+          this.interactionEnergy = 0;
+          this.onResizeBound = () => this.resize();
+        }
+
+        getTargetParticleCount() {
+          const cores = navigator.hardwareConcurrency || 4;
+          const mem = navigator.deviceMemory || 4;
+          const w = window.innerWidth;
+          if (cores <= 2 || mem <= 2) return 500;
+          if (w < 768) return 980;
+          if (w < 1024) return 1450;
+          return 2680;
+        }
+
+        resize() {
+          this.dpr = Math.min(window.devicePixelRatio || 1, 2);
+          this.width = window.innerWidth;
+          this.height = window.innerHeight;
+          this.canvas.width = Math.floor(this.width * this.dpr);
+          this.canvas.height = Math.floor(this.height * this.dpr);
+          this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
+        }
+
+        initParticles() {
+          this.resize();
+          const count = this.getTargetParticleCount();
+          this.particles = new Array(count);
+
+          const crimsonColors = ['#5C1010', '#731317', '#8B1A1A', '#A52A25'];
+          const goldColors = ['#C49A55', '#D4A85A', '#E5C98E'];
+
+          for (let i = 0; i < count; i++) {
+            const roll = Math.random();
+            let layer = 1;
+            let color = crimsonColors[i % crimsonColors.length];
+            let size = 1 + Math.random() * 1.4;
+            let baseAlpha = 0.55 + Math.random() * 0.35;
+
+            if (roll > 0.94) {
+              // Layer 3: White-gold highlight
+              layer = 3;
+              color = '#FFF8E7';
+              size = 2 + Math.random() * 2.2;
+              baseAlpha = 0.75;
+            } else if (roll > 0.68) {
+              // Layer 2: Champagne gold sparkle
+              layer = 2;
+              color = goldColors[i % goldColors.length];
+              size = 1.3 + Math.random() * 1.8;
+              baseAlpha = 0.5 + Math.random() * 0.45;
+            }
+
+            this.particles[i] = {
+              x: Math.random() * this.width,
+              y: Math.random() * this.height,
+              px: 0,
+              py: 0,
+              vx: (Math.random() - 0.5) * 6,
+              vy: (Math.random() - 0.5) * 6,
+              size,
+              color,
+              layer,
+              baseAlpha,
+              alpha: baseAlpha,
+              phase: Math.random() * Math.PI * 2,
+              twinkleSpeed: layer === 3 ? 1.4 + Math.random() : 2.2 + Math.random() * 2
+            };
+          }
+        }
+
+        applyImpulse(clientX, clientY, dirX = 0, dirY = 0, radius = 110, strength = 280) {
+          if (this.dispersing) return;
+          this.interactionEnergy += 0.08;
+          const rSq = radius * radius;
+          for (let i = 0; i < this.particles.length; i++) {
+            const p = this.particles[i];
+            const dx = p.x - clientX;
+            const dy = p.y - clientY;
+            const dSq = dx * dx + dy * dy;
+            if (dSq < rSq && dSq > 0.01) {
+              const dist = Math.sqrt(dSq);
+              const force = (1 - dist / radius) * strength;
+              p.vx += (dx / dist) * force + dirX * 0.45;
+              p.vy += (dy / dist) * force + dirY * 0.45;
+            }
+          }
+        }
+
+        triggerDispersion(originX = this.width / 2, originY = this.height / 2) {
+          this.dispersing = true;
+          this.dispersionOrigin = { x: originX, y: originY };
+          for (let i = 0; i < this.particles.length; i++) {
+            const p = this.particles[i];
+            const dx = p.x - originX;
+            const dy = p.y - originY;
+            const dist = Math.max(12, Math.hypot(dx, dy));
+            const speed = p.layer === 1
+              ? 190 + Math.random() * 240
+              : 320 + Math.random() * 380;
+            p.vx += (dx / dist) * speed + (Math.random() - 0.5) * 60;
+            p.vy += (dy / dist) * speed + (Math.random() - 0.5) * 60;
+          }
+        }
+
+        renderStaticFrame() {
+          this.initParticles();
+          this.updateAndRender(0, 0);
+        }
+
+        start() {
+          if (this.running) return;
+          this.running = true;
+          this.lastTime = performance.now();
+          window.addEventListener('resize', this.onResizeBound);
+          const loop = (now) => {
+            if (!this.running) return;
+            const dt = Math.min((now - this.lastTime) / 1000, 0.05);
+            this.lastTime = now;
+            if (!document.hidden) {
+              this.updateAndRender(dt, now / 1000);
+            }
+            this.rafId = requestAnimationFrame(loop);
+          };
+          this.rafId = requestAnimationFrame(loop);
+        }
+
+        stop() {
+          this.running = false;
+          if (this.rafId) {
+            cancelAnimationFrame(this.rafId);
+            this.rafId = null;
+          }
+          window.removeEventListener('resize', this.onResizeBound);
+          this.ctx.clearRect(0, 0, this.width, this.height);
+          this.particles = [];
+        }
+
+        updateAndRender(dt, timeSec) {
+          const ctx = this.ctx;
+          ctx.clearRect(0, 0, this.width, this.height);
+
+          const damping = this.dispersing ? 0.985 : 0.935;
+
+          for (let i = 0; i < this.particles.length; i++) {
+            const p = this.particles[i];
+            p.px = p.x;
+            p.py = p.y;
+
+            if (!this.dispersing) {
+              p.vx += Math.sin(timeSec * 0.7 + p.phase) * 3 * dt;
+              p.vy += Math.cos(timeSec * 0.6 + p.phase) * 3 * dt;
+            }
+
+            p.vx *= Math.pow(damping, dt * 60);
+            p.vy *= Math.pow(damping, dt * 60);
+
+            p.x += p.vx * dt;
+            p.y += p.vy * dt;
+
+            if (!this.dispersing) {
+              if (p.x < -5) p.x = this.width + 5;
+              if (p.x > this.width + 5) p.x = -5;
+              if (p.y < -5) p.y = this.height + 5;
+              if (p.y > this.height + 5) p.y = -5;
+            } else {
+              // Fade tiny crimson particles first; gold drifts longer
+              const fadeRate = p.layer === 1 ? 1.15 : 0.68;
+              p.baseAlpha = Math.max(0, p.baseAlpha - fadeRate * dt);
+            }
+
+            const twinkle = p.layer === 1
+              ? 1
+              : 0.6 + 0.4 * Math.sin(timeSec * p.twinkleSpeed + p.phase);
+            const alpha = Math.max(0, Math.min(1, p.baseAlpha * twinkle));
+            if (alpha <= 0.01) continue;
+
+            ctx.globalAlpha = alpha;
+            ctx.fillStyle = p.color;
+
+            // Subtle motion trail when particles have high velocity
+            const speedSq = p.vx * p.vx + p.vy * p.vy;
+            if (speedSq > 2500) {
+              ctx.strokeStyle = p.color;
+              ctx.lineWidth = p.size * 0.85;
+              ctx.beginPath();
+              ctx.moveTo(p.px, p.py);
+              ctx.lineTo(p.x, p.y);
+              ctx.stroke();
+            }
+
+            if (p.layer === 3 && alpha > 0.7) {
+              // Soft 4-point star glint + core
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.size * 0.72, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.fillRect(p.x - p.size * 1.3, p.y - 0.5, p.size * 2.6, 1);
+              ctx.fillRect(p.x - 0.5, p.y - p.size * 1.3, 1, p.size * 2.6);
+            } else {
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.size * 0.62, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+          ctx.globalAlpha = 1;
+        }
+      }
+
+      /* ======================================================================
+         6. CENTRAL ANIMATION SEQUENCE CONTROLLER (EXPLICIT STATE MACHINE)
+         ====================================================================== */
+      const STATES = {
+        INITIALIZING: 'INITIALIZING',
+        GLITTER_INTRO: 'GLITTER_INTRO',
+        WAITING_FOR_INTERACTION: 'WAITING_FOR_INTERACTION',
+        GLITTER_DISPERSION: 'GLITTER_DISPERSION',
+        ENVELOPE_APPEARANCE: 'ENVELOPE_APPEARANCE',
+        ENVELOPE_OPENING: 'ENVELOPE_OPENING',
+        LETTER_REVEAL: 'LETTER_REVEAL',
+        HERO_TRANSITION: 'HERO_TRANSITION',
+        COMPLETED: 'COMPLETED'
+      };
+
+      const VALID_TRANSITIONS = {
+        INITIALIZING: ['GLITTER_INTRO', 'HERO_TRANSITION'],
+        GLITTER_INTRO: ['WAITING_FOR_INTERACTION'],
+        WAITING_FOR_INTERACTION: ['GLITTER_DISPERSION'],
+        GLITTER_DISPERSION: ['ENVELOPE_APPEARANCE'],
+        ENVELOPE_APPEARANCE: ['ENVELOPE_OPENING'],
+        ENVELOPE_OPENING: ['LETTER_REVEAL'],
+        LETTER_REVEAL: ['HERO_TRANSITION'],
+        HERO_TRANSITION: ['COMPLETED'],
+        COMPLETED: []
+      };
+
+      class OpeningSequenceController {
+        constructor() {
+          this.state = STATES.INITIALIZING;
+          this.stageEl = document.getElementById('opening-stage');
+          this.envelopeEl = document.getElementById('envelope-scene');
+          this.heroEl = document.getElementById('hero');
+          this.revealBtn = document.getElementById('btn-reveal-invite');
+          this.micBtn = document.getElementById('btn-mic-blow');
+          this.canvas = document.getElementById('glitter-canvas');
+          this.glitter = new GlitterEngine(this.canvas);
+          this.revealTriggered = false;
+          this.idleTimer = null;
+          this.micStream = null;
+          this.micRaf = null;
+          this.lastPointer = null;
+          this.swipeDistance = 0;
+        }
+
+        transitionTo(nextState) {
+          if (!VALID_TRANSITIONS[this.state].includes(nextState)) {
+            return false;
+          }
+          this.state = nextState;
+          this.stageEl.setAttribute('data-state', nextState);
+          return true;
+        }
+
+        wait(ms) {
+          return new Promise((resolve) => {
+            const start = performance.now();
+            const tick = (now) => {
+              if (now - start >= ms) resolve();
+              else requestAnimationFrame(tick);
+            };
+            requestAnimationFrame(tick);
+          });
+        }
+
+        async start() {
+          try {
+            // Stage 1: Velvet Curtains Part to Frame + Dynamic Glitter Introduction (2.4s)
+            this.transitionTo(STATES.GLITTER_INTRO);
+            this.glitter.initParticles();
+            this.glitter.start();
+            await this.wait(450);
+            this.stageEl.classList.add('curtains-framed');
+            await this.wait(1950);
+
+            // Stage 2: Typography Reveal (1.2s)
+            this.stageEl.classList.add('show-copy');
+            await this.wait(1200);
+
+            // Stage 3: User Interaction (with gentle 20s idle fallback)
+            this.transitionTo(STATES.WAITING_FOR_INTERACTION);
+            this.bindInteraction();
+            this.idleTimer = setTimeout(() => this.triggerReveal(), 20000);
+          } catch (err) {
+            this.safeFallbackComplete();
+          }
+        }
+
+        bindInteraction() {
+          this.onPointerMove = (e) => {
+            if (this.state !== STATES.WAITING_FOR_INTERACTION) return;
+            const pt = e.touches ? e.touches[0] : e;
+            const dx = this.lastPointer ? pt.clientX - this.lastPointer.x : 0;
+            const dy = this.lastPointer ? pt.clientY - this.lastPointer.y : 0;
+            this.lastPointer = { x: pt.clientX, y: pt.clientY };
+
+            const moveDist = Math.hypot(dx, dy);
+            this.swipeDistance += moveDist;
+            this.glitter.applyImpulse(pt.clientX, pt.clientY, dx * 4, dy * 4, 115, 220);
+
+            // After substantial brushing/swiping, smoothly trigger reveal
+            if (this.swipeDistance > 900) {
+              this.triggerReveal(pt.clientX, pt.clientY);
+            }
+          };
+
+          this.onPointerDown = (e) => {
+            if (this.state !== STATES.WAITING_FOR_INTERACTION) return;
+            const pt = e.touches ? e.touches[0] : e;
+            this.lastPointer = { x: pt.clientX, y: pt.clientY };
+            this.glitter.applyImpulse(pt.clientX, pt.clientY, 0, 0, 140, 320);
+          };
+
+          this.canvas.addEventListener('mousemove', this.onPointerMove, { passive: true });
+          this.canvas.addEventListener('mousedown', this.onPointerDown, { passive: true });
+          this.canvas.addEventListener('touchstart', this.onPointerDown, { passive: true });
+          this.canvas.addEventListener('touchmove', this.onPointerMove, { passive: true });
+
+          this.revealBtn.addEventListener('click', () => this.triggerReveal());
+          this.micBtn.addEventListener('click', () => this.enableMicrophone());
+        }
+
+        async enableMicrophone() {
+          if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+            this.micBtn.textContent = 'Mic Unavailable';
+            this.micBtn.disabled = true;
+            return;
+          }
+          try {
+            this.micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            this.micBtn.textContent = 'Blow gently now…';
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            const audioCtx = new AudioCtx();
+            const source = audioCtx.createMediaStreamSource(this.micStream);
+            const analyser = audioCtx.createAnalyser();
+            analyser.fftSize = 256;
+            source.connect(analyser);
+            const data = new Uint8Array(analyser.frequencyBinCount);
+
+            const checkBlow = () => {
+              if (this.state !== STATES.WAITING_FOR_INTERACTION) {
+                audioCtx.close().catch(() => {});
+                return;
+              }
+              analyser.getByteFrequencyData(data);
+              let sum = 0;
+              for (let i = 0; i < 24; i++) sum += data[i];
+              const avg = sum / 24;
+              if (avg > 45) {
+                this.glitter.applyImpulse(window.innerWidth / 2, window.innerHeight / 2, 0, -120, 260, 420);
+              }
+              if (avg > 68) {
+                this.triggerReveal();
+                audioCtx.close().catch(() => {});
+                return;
+              }
+              this.micRaf = requestAnimationFrame(checkBlow);
+            };
+            checkBlow();
+          } catch (err) {
+            this.micBtn.textContent = 'Use Reveal Button';
+            this.micBtn.disabled = true;
+          }
+        }
+
+        cleanupInteraction() {
+          clearTimeout(this.idleTimer);
+          if (this.micRaf) cancelAnimationFrame(this.micRaf);
+          if (this.micStream) {
+            this.micStream.getTracks().forEach((t) => t.stop());
+            this.micStream = null;
+          }
+          this.canvas.removeEventListener('mousemove', this.onPointerMove);
+          this.canvas.removeEventListener('mousedown', this.onPointerDown);
+          this.canvas.removeEventListener('touchstart', this.onPointerDown);
+          this.canvas.removeEventListener('touchmove', this.onPointerMove);
+        }
+
+        async triggerReveal(originX, originY) {
+          if (this.revealTriggered || this.state !== STATES.WAITING_FOR_INTERACTION) return;
+          this.revealTriggered = true;
+          this.cleanupInteraction();
+
+          try {
+            // Stage 4: Glitter Dispersion (~1.6s)
+            this.transitionTo(STATES.GLITTER_DISPERSION);
+            this.stageEl.classList.add('hide-copy');
+            this.glitter.triggerDispersion(originX, originY);
+            await this.wait(1600);
+
+            // Stage 5: Curtains Part Wide + Burgundy Envelope Appearance (~1.2s)
+            this.transitionTo(STATES.ENVELOPE_APPEARANCE);
+            this.stageEl.classList.add('curtains-open');
+            this.envelopeEl.classList.add('is-visible');
+            await this.wait(1200);
+
+            // Stage 6: Envelope Flap Opening (~0.95s) + Letter Slide (~1.15s) + Text Hold (~1.6s)
+            this.transitionTo(STATES.ENVELOPE_OPENING);
+            this.envelopeEl.classList.add('is-opening');
+            await this.wait(950);
+
+            this.transitionTo(STATES.LETTER_REVEAL);
+            this.envelopeEl.classList.add('is-letter-risen');
+            await this.wait(1150);
+
+            this.envelopeEl.classList.add('is-letter-text-visible');
+            await this.wait(1600);
+
+            // Stage 7: Transition into Hero (~1.35s)
+            this.transitionTo(STATES.HERO_TRANSITION);
+            this.envelopeEl.classList.add('is-transitioning-hero');
+            this.stageEl.classList.add('is-fading-out');
+            this.heroEl.classList.add('is-entered');
+            await this.wait(1350);
+
+            this.completeSequence();
+          } catch (err) {
+            this.safeFallbackComplete();
+          }
+        }
+
+        completeSequence() {
+          this.transitionTo(STATES.COMPLETED);
+          this.glitter.stop();
+          document.body.classList.remove('scroll-locked');
+          this.stageEl.classList.add('is-hidden');
+          this.stageEl.setAttribute('aria-hidden', 'true');
+        }
+
+        safeFallbackComplete() {
+          this.cleanupInteraction();
+          this.glitter.stop();
+          this.state = STATES.COMPLETED;
+          document.body.classList.remove('scroll-locked');
+          this.heroEl.classList.add('is-entered');
+          this.stageEl.classList.add('is-hidden');
+        }
+      }
+
+      /* ======================================================================
+         7. REMAINING WEBSITE ANIMATIONS & SIGNATURE EFFECTS
+         ====================================================================== */
+      function initScrollReveals() {
+        const items = document.querySelectorAll('.reveal-item');
+        if (!('IntersectionObserver' in window)) {
+          items.forEach((el) => el.classList.add('is-visible'));
+          return;
+        }
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+        items.forEach((el) => observer.observe(el));
+      }
+
+      function initScrollEffects() {
+        const path = document.getElementById('airplane-flight-path');
+        const plane = document.getElementById('paper-airplane');
+        const heroGlow = document.getElementById('hero-parallax-glow');
+        const pathLen = path && path.getTotalLength ? path.getTotalLength() : 0;
+        let ticking = false;
+
+        function updateOnScroll() {
+          ticking = false;
+          if (motionPaused) return;
+          const scrollY = window.scrollY;
+          const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+          const progress = Math.min(1, Math.max(0, scrollY / maxScroll));
+
+          if (heroGlow && scrollY < window.innerHeight * 1.2) {
+            heroGlow.style.transform = `translate(-50%, ${scrollY * 0.25}px)`;
+          }
+
+          if (path && plane && pathLen > 0) {
+            const pt = path.getPointAtLength(progress * pathLen);
+            const ptNext = path.getPointAtLength(Math.min(pathLen, progress * pathLen + 4));
+            const angle = Math.atan2(ptNext.y - pt.y, ptNext.x - pt.x) * (180 / Math.PI);
+            plane.setAttribute('transform', `translate(${pt.x}, ${pt.y}) rotate(${angle})`);
+          }
+
+          // Dynamic scroll-driven depth shift on gallery cards
+          const gallerySection = document.getElementById('gallery');
+          if (gallerySection && !gallerySection.classList.contains('is-hidden')) {
+            const rect = gallerySection.getBoundingClientRect();
+            const vh = window.innerHeight;
+            if (rect.top < vh && rect.bottom > 0) {
+              const rel = (vh / 2 - (rect.top + rect.height / 2)) / vh;
+              const cards = gallerySection.querySelectorAll('.gallery-card.is-visible');
+              cards.forEach((card, idx) => {
+                if (card.classList.contains('is-featured')) return;
+                const colOffset = (idx % 3) - 1; // -1, 0, 1
+                const shift = rel * colOffset * 26;
+                card.style.setProperty('--parallax-y', `${shift.toFixed(1)}px`);
+              });
+            }
+          }
+        }
+
+        window.addEventListener('scroll', () => {
+          if (!ticking) {
+            requestAnimationFrame(updateOnScroll);
+            ticking = true;
+          }
+        }, { passive: true });
+      }
+
+      function initAmbientGlitter() {
+        const canvas = document.getElementById('ambient-glitter-canvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d', { alpha: true });
+        let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const count = window.innerWidth < 768 ? 55 : 110;
+        const specks = [];
+
+        function resize() {
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = window.innerWidth;
+          h = window.innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        resize();
+        window.addEventListener('resize', resize);
+
+        const colors = ['#E5C98E', '#C49A55', '#FFF8E7', '#A52A25'];
+        for (let i = 0; i < count; i++) {
+          specks.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            vx: (Math.random() - 0.5) * 14,
+            vy: -6 - Math.random() * 14,
+            size: 1.1 + Math.random() * 2.1,
+            color: colors[i % colors.length],
+            phase: Math.random() * Math.PI * 2,
+            speed: 1.6 + Math.random() * 2.2,
+            isStar: i % 7 === 0
+          });
+        }
+
+        let last = performance.now();
+        function tick(now) {
+          const dt = Math.min((now - last) / 1000, 0.05);
+          last = now;
+          if (!document.hidden && !motionPaused) {
+            ctx.clearRect(0, 0, w, h);
+            const t = now / 1000;
+            for (let i = 0; i < specks.length; i++) {
+              const s = specks[i];
+              s.x += (s.vx + Math.sin(t * 0.8 + s.phase) * 8) * dt;
+              s.y += s.vy * dt;
+              if (s.y < -10) { s.y = h + 10; s.x = Math.random() * w; }
+              if (s.x < -10) s.x = w + 10;
+              if (s.x > w + 10) s.x = -10;
+              const alpha = 0.25 + 0.6 * (0.5 + 0.5 * Math.sin(t * s.speed + s.phase));
+              ctx.globalAlpha = alpha;
+              ctx.fillStyle = s.color;
+              if (s.isStar && alpha > 0.6) {
+                ctx.fillRect(s.x - s.size * 1.4, s.y - 0.5, s.size * 2.8, 1);
+                ctx.fillRect(s.x - 0.5, s.y - s.size * 1.4, 1, s.size * 2.8);
+              } else {
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.size * 0.6, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            }
+            ctx.globalAlpha = 1;
+          }
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      }
+
+      function initRosePetals() {
+        const container = document.getElementById('petals-layer');
+        const count = window.innerWidth < 768 ? 8 : 14;
+        for (let i = 0; i < count; i++) {
+          const petal = document.createElement('div');
+          petal.className = i % 3 === 0 ? 'rose-petal is-gold' : 'rose-petal';
+          petal.style.left = `${Math.random() * 100}vw`;
+          petal.style.animationDuration = `${11 + Math.random() * 9}s`;
+          petal.style.animationDelay = `${-Math.random() * 15}s`;
+          container.appendChild(petal);
+        }
+      }
+
+      function initCursorAndTapEffects() {
+        const glow = document.getElementById('cursor-glow');
+        if (window.matchMedia('(hover: hover) and (pointer: fine)').matches && glow) {
+          window.addEventListener('mousemove', (e) => {
+            if (motionPaused) return;
+            glow.classList.add('is-active');
+            glow.style.left = `${e.clientX}px`;
+            glow.style.top = `${e.clientY}px`;
+          }, { passive: true });
+        }
+
+        window.addEventListener('touchstart', (e) => {
+          if (motionPaused || !e.touches[0]) return;
+          const ripple = document.createElement('div');
+          ripple.className = 'tap-ripple';
+          ripple.style.left = `${e.touches[0].clientX}px`;
+          ripple.style.top = `${e.touches[0].clientY}px`;
+          document.body.appendChild(ripple);
+          ripple.addEventListener('animationend', () => ripple.remove(), { once: true });
+        }, { passive: true });
+      }
+
+      function releaseWishLanterns() {
+        const layer = document.getElementById('lantern-layer');
+        const configs = [
+          { left: '28%', anim: 'riseLantern1', dur: '7.5s', delay: '0s' },
+          { left: '50%', anim: 'riseLantern2', dur: '8.4s', delay: '0.35s' },
+          { left: '68%', anim: 'riseLantern3', dur: '7.9s', delay: '0.7s' }
+        ];
+
+        configs.forEach((cfg) => {
+          const el = document.createElement('div');
+          el.className = 'wish-lantern';
+          el.style.left = cfg.left;
+          el.style.animation = `${cfg.anim} ${cfg.dur} ease-out ${cfg.delay} forwards`;
+          el.innerHTML = `
+            <svg viewBox="0 0 44 60" width="44" height="60" aria-hidden="true">
+              <defs>
+                <radialGradient id="lg" cx="50%" cy="60%" r="55%">
+                  <stop offset="0%" stop-color="#FFF8E7"/>
+                  <stop offset="55%" stop-color="#E5C98E"/>
+                  <stop offset="100%" stop-color="#A52A25"/>
+                </radialGradient>
+              </defs>
+              <path d="M10,6 C10,2 34,2 34,6 L38,40 C38,48 28,54 22,54 C16,54 6,48 6,40 Z" fill="url(#lg)" opacity="0.92"/>
+              <ellipse cx="22" cy="52" rx="7" ry="3" fill="#FFF8E7"/>
+            </svg>
+          `;
+          layer.appendChild(el);
+          el.addEventListener('animationend', () => el.remove(), { once: true });
+        });
+      }
+
+      /* ======================================================================
+         8. LIGHTBOX CONTROLS (KEYBOARD, SWIPE, COUNTER)
+         ====================================================================== */
+      let currentPhotoIndex = 0;
+      let touchStartX = 0;
+
+      function openLightbox(index) {
+        const gallery = WEDDING_CONFIG.gallery;
+        if (!gallery.length) return;
+        currentPhotoIndex = index;
+        updateLightbox();
+        document.getElementById('lightbox').classList.add('is-open');
+      }
+
+      function closeLightbox() {
+        document.getElementById('lightbox').classList.remove('is-open');
+      }
+
+      function updateLightbox() {
+        const gallery = WEDDING_CONFIG.gallery;
+        const item = gallery[currentPhotoIndex];
+        const img = document.getElementById('lightbox-img');
+        img.src = item.src;
+        img.alt = item.alt || `Photograph ${currentPhotoIndex + 1}`;
+        document.getElementById('lightbox-counter').textContent = `${currentPhotoIndex + 1} / ${gallery.length}`;
+      }
+
+      function stepLightbox(delta) {
+        const len = WEDDING_CONFIG.gallery.length;
+        if (!len) return;
+        currentPhotoIndex = (currentPhotoIndex + delta + len) % len;
+        updateLightbox();
+      }
+
+      function initLightbox() {
+        const lb = document.getElementById('lightbox');
+        document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+        document.getElementById('lightbox-prev').addEventListener('click', () => stepLightbox(-1));
+        document.getElementById('lightbox-next').addEventListener('click', () => stepLightbox(1));
+
+        lb.addEventListener('click', (e) => {
+          if (e.target === lb) closeLightbox();
+        });
+        lb.addEventListener('touchstart', (e) => {
+          touchStartX = e.touches[0].clientX;
+        }, { passive: true });
+        lb.addEventListener('touchend', (e) => {
+          const diff = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(diff) > 45) stepLightbox(diff < 0 ? 1 : -1);
+        }, { passive: true });
+
+        document.addEventListener('keydown', (e) => {
+          if (!lb.classList.contains('is-open')) return;
+          if (e.key === 'Escape') closeLightbox();
+          if (e.key === 'ArrowLeft') stepLightbox(-1);
+          if (e.key === 'ArrowRight') stepLightbox(1);
+        });
+      }
+
+      /* ======================================================================
+         9. BOOTSTRAP
+         ====================================================================== */
+      document.addEventListener('DOMContentLoaded', () => {
+        hydrateContent();
+        initCountdown();
+        initScrollReveals();
+        initScrollEffects();
+        initAmbientGlitter();
+        initRosePetals();
+        initCursorAndTapEffects();
+        initLightbox();
+
+        document.getElementById('btn-save-date').addEventListener('click', () => downloadICS('all'));
+        document.getElementById('venue-calendar-btn').addEventListener('click', () => downloadICS('all'));
+        document.querySelectorAll('[data-ics-event]').forEach((btn) => {
+          btn.addEventListener('click', () => downloadICS(btn.getAttribute('data-ics-event')));
+        });
+        document.getElementById('btn-wish-lantern').addEventListener('click', releaseWishLanterns);
+
+        const motionBtn = document.getElementById('btn-motion-toggle');
+        motionBtn.addEventListener('click', () => {
+          motionPaused = !motionPaused;
+          document.body.classList.toggle('motion-paused', motionPaused);
+          motionBtn.textContent = motionPaused ? 'Resume Motion' : 'Pause Motion';
+          motionBtn.setAttribute('aria-pressed', String(motionPaused));
+        });
+
+        const controller = new OpeningSequenceController();
+        window.__OPENING_CONTROLLER__ = controller;
+        controller.start();
+      });
+    })();
+  </script>
+</body>
+</html>
