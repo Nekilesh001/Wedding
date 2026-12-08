@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harish M &amp; Nisha R — Reception Invitation</title>
+
+  <link rel="icon" href="./assets/images/couple.png" type="image/png" />
+  <meta name="theme-color" content="#1a0710" />
+  <meta name="description" content="Reception Invitation of Harish M &amp; Nisha R — 14 February 2027, Urban Green, KNG Pudur, Tamil Nadu." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Harish M &amp; Nisha R | Reception Invitation" />
+  <meta property="og:description" content="You are invited to celebrate our wedding reception on 14 February 2027 at Urban Green, KNG Pudur." />
+  <meta property="og:image" content="./assets/images/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome 6.4.0 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <!-- GSAP 3.12.2 + ScrollTrigger + MotionPathPlugin -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/MotionPathPlugin.min.js" defer></script>
+
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+</head>
+<body class="scroll-locked">
+  <!-- Fixed Velvet-Maroon Atmosphere (No stripes, smooth deep velvet glow + grain) -->
+  <div id="velvet-backdrop" aria-hidden="true">
+    <div class="velvet-glow" id="velvet-glow"></div>
+    <svg class="film-grain" xmlns="http://www.w3.org/2000/svg">
+      <filter id="grain-filter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain-filter)" />
+    </svg>
+  </div>
+
+  <!-- Shared Canvas for Stars, Golden Glitter & Embers -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- INTRO LAYER (Parts A, B, C) -->
+  <div id="intro-layer" role="region" aria-label="Wedding Invitation Intro">
+    <button id="skip-btn" class="skip-btn" type="button">
+      Skip <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+    </button>
+
+    <!-- Shock ring on reveal -->
+    <div id="shock-ring" class="shock-ring" aria-hidden="true"></div>
+
+    <!-- PART A: Gate Prompt -->
+    <div id="part-a-gate" class="intro-panel">
+      <p class="gate-title" id="gate-title"></p>
+      <p class="gate-subtitle" id="gate-subtitle"></p>
+      <button id="mic-btn" class="mic-btn" type="button">
+        Prefer to blow? Use microphone
+      </button>
+    </div>
+
+    <!-- PART B: "You are invited" Write-On -->
+    <div id="part-b-script" class="intro-panel" hidden>
+      <div class="writeon-wrap">
+        <span class="writeon-stroke font-script" id="writeon-stroke" aria-hidden="true"></span>
+        <span class="writeon-fill font-script" id="writeon-fill"></span>
+        <span class="writeon-dot" id="writeon-dot" aria-hidden="true"></span>
+      </div>
+      <p class="script-sub" id="script-sub"></p>
+    </div>
+
+    <!-- PART C: Stage Video (Plays Once) -->
+    <div id="part-c-video" class="video-panel" hidden>
+      <video
+        id="stage-video"
+        class="stage-video"
+        muted
+        playsinline
+        preload="auto"
+      >
+        <source src="./assets/video/stage.webm" type="video/webm" />
+        <source src="./assets/video/stage.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+
+  <!-- PART D: Velvet-Red Invitation Card + Remaining Sections -->
+  <main id="main-page" class="main-page" hidden>
+    <!-- Curved Dashed Sparkle Path (SVG + GSAP MotionPath dot) -->
+    <svg class="sparkle-arc-svg" viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true">
+      <path
+        id="sparkle-arc-path"
+        d="M -40 360 Q 400 40 840 320"
+        fill="none"
+        stroke="rgba(233, 207, 122, 0.25)"
+        stroke-width="1.5"
+        stroke-dasharray="6 10"
+      />
+      <circle id="sparkle-arc-dot" r="4" fill="#ffe58a" />
+    </svg>
+
+    <!-- FIRST SCREEN: Double-Bordered Velvet Invitation Card -->
+    <section class="hero-card-section" id="sec-card">
+      <div class="double-card" id="hero-card">
+        <div class="double-card-inner">
+          <p class="card-kicker" id="card-kicker"></p>
+          <h1 class="card-names font-italic-serif" id="card-names"></h1>
+
+          <!-- Gold-Foil Scratch Card Covering Both Date Lines -->
+          <div class="scratch-box" id="scratch-box">
+            <div class="scratch-dates">
+              <p class="card-date-main" id="card-date-main"></p>
+              <p class="card-date-sub" id="card-date-sub"></p>
+            </div>
+            <canvas
+              id="scratch-canvas"
+              class="scratch-canvas"
+              width="360"
+              height="84"
+              aria-label="Scratch to reveal the wedding dates"
+            ></canvas>
+          </div>
+          <canvas id="scratch-burst" class="scratch-burst" width="380" height="120" aria-hidden="true"></canvas>
+
+          <div class="card-actions">
+            <button id="tap-reveal-btn" class="btn-text-gold" type="button">
+              Tap to reveal
+            </button>
+            <button id="save-date-btn" class="btn-gold-pill" type="button">
+              SAVE THE DATE
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Countdown (Hidden Until Date Reveal) -->
+      <div id="countdown-panel" class="countdown-panel" hidden>
+        <p class="countdown-kicker">THE CELEBRATION BEGINS IN</p>
+        <div id="countdown-grid" class="countdown-grid">
+          <div class="cd-box"><span class="cd-num" id="cd-days">00</span><span class="cd-lbl">DAYS</span></div>
+          <div class="cd-box"><span class="cd-num" id="cd-hours">00</span><span class="cd-lbl">HOURS</span></div>
+          <div class="cd-box"><span class="cd-num" id="cd-mins">00</span><span class="cd-lbl">MINS</span></div>
+          <div class="cd-box"><span class="cd-num" id="cd-secs">00</span><span class="cd-lbl">SECS</span></div>
+        </div>
+        <p id="countdown-done" class="countdown-done font-script" hidden>Today is the day</p>
+      </div>
+
+      <div id="scroll-cue" class="scroll-cue">
+        <span>Scroll to explore</span>
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </div>
+    </section>
+
+    <!-- 1. INVITATION -->
+    <section class="content-section" id="sec-invitation">
+      <div class="reveal-block">
+        <p class="invite-lead" id="invite-lead"></p>
+        <h2 class="invite-name font-italic-serif" id="bride-name"></h2>
+        <p class="invite-parents" id="bride-parents"></p>
+        <div class="gold-divider-amp" aria-hidden="true">
+          <span class="gold-line"></span>
+          <span class="font-script amp-glyph">&amp;</span>
+          <span class="gold-line"></span>
+        </div>
+        <h2 class="invite-name font-italic-serif" id="groom-name"></h2>
+        <p class="invite-parents" id="groom-parents"></p>
+      </div>
+    </section>
+
+    <!-- 2. EVENTS -->
+    <section class="content-section" id="sec-events">
+      <div class="reveal-block">
+        <p class="section-kicker">THE EVENING</p>
+        <h2 class="section-title">Wedding Reception</h2>
+        <div id="events-grid" class="events-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. LOCATION -->
+    <section class="content-section" id="sec-location">
+      <div class="reveal-block">
+        <p class="section-kicker">DIRECTIONS</p>
+        <h2 class="section-title">Location</h2>
+        <div class="velvet-glass location-card">
+          <a id="loc-map-preview" href="#" target="_blank" rel="noopener noreferrer" class="map-placeholder" style="display:flex;text-decoration:none;">
+            <div class="map-grid" aria-hidden="true"></div>
+            <i class="fa-solid fa-location-dot map-pin" aria-hidden="true"></i>
+            <p class="map-label">KNG Pudur, Somayampalayam, Tamil Nadu</p>
+          </a>
+          <h3 class="venue-title" id="loc-name"></h3>
+          <p class="venue-addr" id="loc-addr"></p>
+          <a id="loc-map-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-gold-pill">
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+            <span>Open in Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. NOTE FROM THE COUPLE -->
+    <section class="content-section" id="sec-note">
+      <div class="reveal-block">
+        <p class="section-kicker">WITH LOVE</p>
+        <h2 class="section-title">A Note From The Couple</h2>
+        <div class="velvet-glass note-card">
+          <p class="note-quote" id="couple-note"></p>
+          <p class="note-sign font-script" id="couple-sign"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FOOTER -->
+    <footer class="content-section footer-section" id="sec-footer">
+      <div class="reveal-block">
+        <p class="section-kicker">DRESS CODE</p>
+        <p class="dress-text" id="dress-text"></p>
+        <div class="gold-line-center" aria-hidden="true"></div>
+        <p class="closing-line" id="closing-line"></p>
+        <p class="closing-names font-italic-serif" id="closing-names"></p>
+        <div class="footer-actions">
+          <a id="whatsapp-share" href="#" target="_blank" rel="noopener noreferrer" class="btn-gold-pill">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            <span>Share on WhatsApp</span>
+          </a>
+          <button id="replay-btn" type="button" class="btn-text-gold">
+            <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Replay intro
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <audio id="bg-music" loop preload="none"></audio>
+
+  <button id="music-toggle" class="music-btn" type="button" aria-label="Toggle background music" aria-pressed="false">
+    <svg id="music-icon-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    </svg>
+    <svg id="music-icon-off" class="is-hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+  </button>
+</body>
+</html>
