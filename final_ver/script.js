@@ -5,7 +5,12 @@
  */
 
 const CONFIG = {
-  MUSIC: './assets/audio/bhajan.mp3',
+  MUSIC: './assets/audio/bgm.mp3',
+  MUSIC_CREDIT: {
+    title: '',
+    artist: '',
+    source: '',
+  },
   STAR_COUNT: 250,
   GLITTER_COUNT: 120,
   EMBER_COUNT: 14,
@@ -13,6 +18,8 @@ const CONFIG = {
   VIDEO_HAS_EFFECTS: true, // Verified: golden glitter & golden butterfly with tail baked in
   LOOP_VIDEO: false,
   ENABLE_MIC_OPTION: true,
+  SHOW_CHARACTER: true,
+  CHARACTER_SRC: './assets/images/boss-baby.webp',
 };
 
 const RSVP_ENDPOINT = '';
@@ -27,20 +34,34 @@ const CONTENT = {
   scriptSub: 'To celebrate our reception',
 
   cardKicker: 'RECEPTION INVITATION',
-  cardNames: 'Harish M & Nisha R',
+  cardNames: 'Harish M & Nishanthini R',
   cardDateMain: '14 FEBRUARY 2027 · SUNDAY',
   cardDateSub: '6:00 PM – 10:00 PM · Urban Green, KNG Pudur',
   countdownTargetIST: '2027-02-14T18:00:00+05:30',
 
   inviteLead:
-    'Together with our families, we warmly invite you to join us in celebrating the wedding reception of',
+    'On this memorable occasion, we seek the honour of your gracious presence and the warmth of your blessing to make this celebration truly special.',
   bride: {
-    name: 'Nisha R',
+    name: 'Nishanthini R',
     parents: 'Bride',
   },
   groom: {
     name: 'Harish M',
     parents: 'Groom',
+  },
+  familyWishes: {
+    heading: 'WITH LOVE AND BEST WISHES FROM',
+    groomLabel: "Groom's Family",
+    groomMembers: [
+      'Mr. Muralidharan & Mrs. Vatsala',
+      'Mr. Ajay & Mrs. Swarna Lakshmi',
+      'Master Ishaan Rudhvik',
+    ],
+    brideLabel: "Bride's Family",
+    brideMembers: [
+      'Mr. Rajasekaran & Mrs. Mahadevi',
+      'Mr. Dharshan Raj',
+    ],
   },
 
   events: [
@@ -68,13 +89,17 @@ const CONTENT = {
 
   coupleNote:
     '"Your presence will make our celebration truly special. Join us for an evening of music, laughter, and dinner as we celebrate this new chapter together."',
-  coupleSign: '— Harish M & Nisha R',
+  coupleSign: '— Harish M & Nishanthini R',
 
   dressCode: 'Evening festive / Traditional attire',
   closingLine: 'We cannot wait to celebrate with you.',
-  closingNames: 'Harish M & Nisha R',
+  closingNames: 'Harish M & Nishanthini R',
+  contacts: [
+    { name: 'Nishanthini', phone: '+91 96775 99242', tel: '+919677599242' },
+    { name: 'Harish', phone: '+91 82206 11692', tel: '+918220611692' },
+  ],
   whatsappText:
-    'You are warmly invited to the wedding reception of Harish M & Nisha R on 14 February 2027 (6:00 PM – 10:00 PM) at Urban Green, KNG Pudur, Coimbatore! ',
+    'You are warmly invited to the wedding reception of Harish M & Nishanthini R on 14 February 2027 (6:00 PM – 10:00 PM) at Urban Green, KNG Pudur, Coimbatore! ',
 };
 
 /* ============================================================================
@@ -90,6 +115,7 @@ let sequenceStarted = false;
 let activeSequenceTimer = null;
 
 document.addEventListener('DOMContentLoaded', () => {
+  initLoader();
   populateContent();
   setupAudio();
   const fx = initSharedCanvas();
@@ -117,10 +143,22 @@ function populateContent() {
   setText('card-date-sub', CONTENT.cardDateSub);
 
   setText('invite-lead', CONTENT.inviteLead);
-  setText('bride-name', CONTENT.bride.name);
-  setText('bride-parents', CONTENT.bride.parents);
-  setText('groom-name', CONTENT.groom.name);
-  setText('groom-parents', CONTENT.groom.parents);
+
+  setText('family-heading', CONTENT.familyWishes.heading);
+  setText('groom-family-label', CONTENT.familyWishes.groomLabel);
+  setText('bride-family-label', CONTENT.familyWishes.brideLabel);
+  const groomList = document.getElementById('groom-family-list');
+  if (groomList) {
+    groomList.innerHTML = CONTENT.familyWishes.groomMembers
+      .map((name) => `<li><span>${esc(name)}</span></li>`)
+      .join('');
+  }
+  const brideList = document.getElementById('bride-family-list');
+  if (brideList) {
+    brideList.innerHTML = CONTENT.familyWishes.brideMembers
+      .map((name) => `<li>${esc(name)}</li>`)
+      .join('');
+  }
 
   const eventsGrid = document.getElementById('events-grid');
   if (eventsGrid) {
@@ -141,12 +179,6 @@ function populateContent() {
             )
             .join('')}
         </ul>
-        <p class="event-venue">${esc(ev.venue)}</p>
-        <p class="event-addr">${esc(ev.address)}</p>
-        <a href="${esc(ev.mapUrl)}" target="_blank" rel="noopener noreferrer" class="btn-gold-pill">
-          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-          <span>View Location</span>
-        </a>
       </article>`
       )
       .join('');
@@ -162,9 +194,21 @@ function populateContent() {
   setText('couple-note', CONTENT.coupleNote);
   setText('couple-sign', CONTENT.coupleSign);
 
-  setText('dress-text', CONTENT.dressCode);
   setText('closing-line', CONTENT.closingLine);
   setText('closing-names', CONTENT.closingNames);
+
+  const contactRow = document.getElementById('contact-row');
+  if (contactRow && Array.isArray(CONTENT.contacts)) {
+    contactRow.innerHTML = CONTENT.contacts
+      .map(
+        (c) => `
+      <a href="tel:${esc(c.tel)}" class="contact-pill">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+        <span>${esc(c.name)}: ${esc(c.phone)}</span>
+      </a>`
+      )
+      .join('');
+  }
 
   const wa = document.getElementById('whatsapp-share');
   if (wa) {
@@ -173,6 +217,138 @@ function populateContent() {
 
   const micBtn = document.getElementById('mic-btn');
   if (micBtn && !CONFIG.ENABLE_MIC_OPTION) micBtn.hidden = true;
+
+  const creditEl = document.getElementById('music-credit');
+  if (creditEl && CONFIG.MUSIC_CREDIT) {
+    const { title, artist, source } = CONFIG.MUSIC_CREDIT;
+    if (title || artist || source) {
+      const parts = [];
+      if (title) parts.push(`Music: ${title}`);
+      if (artist) parts.push(`by ${artist}`);
+      if (source) parts.push(`— ${source}`);
+      creditEl.textContent = parts.join(' ');
+      creditEl.hidden = false;
+    } else {
+      creditEl.hidden = true;
+    }
+  }
+
+  const bossWrap = document.getElementById('boss-wrap');
+  if (bossWrap) {
+    if (!CONFIG.SHOW_CHARACTER) {
+      bossWrap.hidden = true;
+    } else if (CONFIG.CHARACTER_SRC) {
+      const webpSrc = document.getElementById('boss-webp-src');
+      const bossImg = document.getElementById('boss-img');
+      if (webpSrc && CONFIG.CHARACTER_SRC.endsWith('.webp')) {
+        webpSrc.srcset = CONFIG.CHARACTER_SRC;
+      } else if (bossImg) {
+        if (webpSrc) webpSrc.remove();
+        bossImg.src = CONFIG.CHARACTER_SRC;
+      }
+    }
+  }
+}
+
+/* ============================================================================
+   Loader (Real Fonts, First-Screen Assets & Video Buffer Progress)
+   ============================================================================ */
+
+function initLoader() {
+  const loader = document.getElementById('site-loader');
+  const bar = document.getElementById('loader-bar');
+  const video = document.getElementById('stage-video');
+  if (!loader) return;
+
+  const startTime = performance.now();
+  const MIN_MS = 1200;
+  const MAX_MS = 10000;
+  let finished = false;
+
+  const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  const isSlowConn = Boolean(
+    conn && (conn.saveData || conn.effectiveType === '2g' || conn.effectiveType === '3g' || conn.effectiveType === 'slow-2g')
+  );
+  if (video && isSlowConn) {
+    video.preload = 'metadata';
+  }
+
+  let fontProgress = 0;
+  let imgProgress = 0;
+  let videoProgress = isSlowConn || !video ? 1 : 0;
+
+  const updateBar = () => {
+    const total = Math.round(((fontProgress + imgProgress + videoProgress) / 3) * 100);
+    if (bar) bar.style.width = `${Math.min(100, Math.max(5, total))}%`;
+  };
+
+  const finishLoader = () => {
+    if (finished) return;
+    finished = true;
+    if (bar) bar.style.width = '100%';
+    const elapsed = performance.now() - startTime;
+    const wait = Math.max(0, MIN_MS - elapsed);
+    setTimeout(() => {
+      loader.classList.add('is-fading');
+      setTimeout(() => loader.remove(), 620);
+    }, wait);
+  };
+
+  const checkAllReady = () => {
+    updateBar();
+    if (fontProgress >= 1 && imgProgress >= 1 && videoProgress >= 1) {
+      finishLoader();
+    }
+  };
+
+  // 1. Document fonts
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => {
+      fontProgress = 1;
+      checkAllReady();
+    });
+  } else {
+    fontProgress = 1;
+  }
+
+  // 2. First-screen images / poster preload
+  const posterSrc = video ? video.getAttribute('poster') : '';
+  if (posterSrc) {
+    const pre = new Image();
+    pre.onload = pre.onerror = () => {
+      imgProgress = 1;
+      checkAllReady();
+    };
+    pre.src = posterSrc;
+  } else {
+    imgProgress = 1;
+  }
+
+  // 3. Stage video buffering (skip full upfront buffer on slow connections)
+  if (video && !isSlowConn) {
+    const updateVideoBuf = () => {
+      if (video.readyState >= 4) {
+        videoProgress = 1;
+      } else if (video.buffered && video.buffered.length > 0 && video.duration > 0) {
+        videoProgress = Math.min(1, video.buffered.end(video.buffered.length - 1) / video.duration);
+      }
+      checkAllReady();
+    };
+    video.addEventListener('progress', updateVideoBuf);
+    video.addEventListener('canplaythrough', () => {
+      videoProgress = 1;
+      checkAllReady();
+    }, { once: true });
+    video.addEventListener('error', () => {
+      videoProgress = 1;
+      checkAllReady();
+    }, { once: true });
+    if (video.readyState >= 4) videoProgress = 1;
+  }
+
+  updateBar();
+  checkAllReady();
+  setTimeout(finishLoader, MAX_MS);
 }
 
 /* ============================================================================
@@ -184,9 +360,24 @@ function setupAudio() {
   const btn = document.getElementById('music-toggle');
   if (!audio || !btn) return;
 
+  btn.hidden = true;
+  audioReady = false;
+
+  if (!CONFIG.MUSIC) return;
+  audio.preload = 'auto';
   audio.src = CONFIG.MUSIC;
+  audio.load();
+
+  const onReady = () => {
+    audioReady = true;
+    btn.hidden = false;
+  };
+  audio.addEventListener('loadedmetadata', onReady, { once: true });
+  audio.addEventListener('canplay', onReady, { once: true });
+
   audio.addEventListener('error', () => {
     audioReady = false;
+    btn.hidden = true;
   });
 
   btn.addEventListener('click', (e) => {
@@ -198,14 +389,24 @@ function setupAudio() {
 
     if (!audioReady) return;
     if (isMuted) audio.pause();
-    else audio.play().catch(() => {});
+    else audio.play().catch(() => { });
   });
 }
 
 function startMusic() {
   const audio = document.getElementById('bg-music');
   if (!audio || !audioReady || isMuted) return;
-  audio.play().catch(() => {});
+  if (!audio.paused) return;
+  audio.volume = 0;
+  audio.play().then(() => {
+    const start = performance.now();
+    const fade = (now) => {
+      const t = Math.min(1, (now - start) / 1000);
+      audio.volume = t;
+      if (t < 1 && !isMuted) requestAnimationFrame(fade);
+    };
+    requestAnimationFrame(fade);
+  }).catch(() => { });
 }
 
 /* ============================================================================
@@ -215,7 +416,7 @@ function startMusic() {
 function initSharedCanvas() {
   const canvas = document.getElementById('fx-canvas');
   if (!canvas) {
-    return { burst: () => {}, setMode: () => {}, pause: () => {}, resume: () => {} };
+    return { burst: () => { }, setMode: () => { }, pause: () => { }, resume: () => { } };
   }
   const ctx = canvas.getContext('2d');
 
@@ -786,7 +987,7 @@ function initScrollReveals() {
       y: 24,
       opacity: 0,
       duration: 0.7,
-      stagger: 0.1,
+      stagger: 0.12,
       ease: 'power2.out',
       scrollTrigger: {
         trigger: block,
@@ -794,6 +995,203 @@ function initScrollReveals() {
         toggleActions: 'play none none reverse',
       },
     });
+  });
+
+  document.querySelectorAll('.family-col').forEach((col) => {
+    gsap.from(col, {
+      y: 26,
+      opacity: 0,
+      duration: 0.7,
+      ease: 'power2.out',
+      scrollTrigger: {
+        trigger: col,
+        start: 'top 86%',
+        toggleActions: 'play none none reverse',
+      },
+    });
+  });
+
+  initBossCharacter();
+}
+
+function initBossCharacter() {
+  if (!CONFIG.SHOW_CHARACTER) return;
+  const bossWrap = document.getElementById('boss-wrap');
+  const bossMotion = document.getElementById('boss-motion');
+  const bossImg = document.getElementById('boss-img');
+  const bossShadow = document.getElementById('boss-shadow');
+  if (!bossWrap || !bossMotion || !bossImg || !bossShadow) return;
+
+  const refreshAfterDecode = () => {
+    if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.refresh();
+  };
+  if (typeof bossImg.decode === 'function') {
+    bossImg.decode().then(refreshAfterDecode).catch(refreshAfterDecode);
+  } else if (bossImg.complete) {
+    refreshAfterDecode();
+  } else {
+    bossImg.addEventListener('load', refreshAfterDecode, { once: true });
+  }
+
+  const reduced =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) {
+    gsap.fromTo(
+      bossMotion,
+      { opacity: 0 },
+      {
+        opacity: 1,
+        duration: 0.4,
+        ease: 'power1.out',
+        scrollTrigger: {
+          id: 'boss-in',
+          trigger: bossWrap,
+          start: 'top 85%',
+          once: true,
+        },
+      }
+    );
+    return;
+  }
+
+  let floatTween = null;
+  let shadowTween = null;
+  let inView = false;
+
+  const syncIdlePause = () => {
+    const shouldPlay = inView && !document.hidden;
+    if (floatTween) {
+      if (shouldPlay) floatTween.play();
+      else floatTween.pause();
+    }
+    if (shadowTween) {
+      if (shouldPlay) shadowTween.play();
+      else shadowTween.pause();
+    }
+  };
+
+  document.addEventListener('visibilitychange', syncIdlePause);
+
+  const startIdleFloat = () => {
+    bossMotion.style.willChange = 'auto';
+    floatTween = gsap.fromTo(
+      bossImg,
+      { y: 0, rotation: -1.2, scale: 1 },
+      {
+        y: -6,
+        rotation: 1.2,
+        scale: 1.01,
+        duration: 4.5,
+        ease: 'sine.inOut',
+        yoyo: true,
+        repeat: -1,
+        paused: !inView || document.hidden,
+      }
+    );
+    shadowTween = gsap.fromTo(
+      bossShadow,
+      { scaleX: 1, opacity: 1 },
+      {
+        scaleX: 0.85,
+        opacity: 0.65,
+        duration: 4.5,
+        ease: 'sine.inOut',
+        yoyo: true,
+        repeat: -1,
+        paused: !inView || document.hidden,
+      }
+    );
+    syncIdlePause();
+  };
+
+  // a) Entrance on scroll (plays once)
+  bossMotion.style.willChange = 'transform, opacity';
+  gsap.fromTo(
+    bossMotion,
+    { x: -40, y: 30, rotation: -4, opacity: 0 },
+    {
+      x: 0,
+      y: 0,
+      rotation: 0,
+      opacity: 1,
+      duration: 0.9,
+      ease: 'back.out(1.4)',
+      onComplete: startIdleFloat,
+      scrollTrigger: {
+        id: 'boss-in',
+        trigger: bossWrap,
+        start: 'top 85%',
+        once: true,
+      },
+    }
+  );
+
+  // b) Pause idle loop when off-screen
+  ScrollTrigger.create({
+    trigger: bossWrap,
+    start: 'top bottom',
+    end: 'bottom top',
+    onToggle: (self) => {
+      inView = self.isActive;
+      syncIdlePause();
+    },
+  });
+
+  // c) Scroll parallax on tablet/desktop (skip on mobile to avoid jitter)
+  if (window.innerWidth >= 600) {
+    gsap.to(bossWrap, {
+      y: 25,
+      ease: 'none',
+      scrollTrigger: {
+        id: 'boss-parallax',
+        trigger: '#groom-family-card',
+        start: 'top bottom',
+        end: 'bottom top',
+        scrub: 0.6,
+      },
+    });
+  }
+
+  // d) Optional tap/click happy hop + 7 tiny gold sparkles (debounced)
+  let hopBusy = false;
+  bossImg.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (hopBusy) return;
+    hopBusy = true;
+
+    bossImg.style.willChange = 'transform';
+    gsap
+      .timeline({
+        onComplete: () => {
+          bossImg.style.willChange = 'auto';
+          hopBusy = false;
+        },
+      })
+      .to(bossImg, { y: -14, duration: 0.2, ease: 'power2.out', overwrite: 'auto' })
+      .to(bossImg, { y: 0, duration: 0.25, ease: 'bounce.out', overwrite: 'auto' });
+
+    for (let i = 0; i < 7; i++) {
+      const sp = document.createElement('span');
+      sp.className = 'boss-sparkle';
+      sp.style.left = `${35 + Math.random() * 35}%`;
+      sp.style.top = `${25 + Math.random() * 35}%`;
+      bossWrap.appendChild(sp);
+      const ang = -Math.PI + Math.random() * Math.PI * 2;
+      const dist = 24 + Math.random() * 34;
+      gsap.fromTo(
+        sp,
+        { scale: 0.4, opacity: 1, x: 0, y: 0 },
+        {
+          scale: 1.2,
+          opacity: 0,
+          x: Math.cos(ang) * dist,
+          y: Math.sin(ang) * dist - 14,
+          duration: 0.65 + Math.random() * 0.25,
+          ease: 'power2.out',
+          onComplete: () => sp.remove(),
+        }
+      );
+    }
   });
 }
 
@@ -817,7 +1215,7 @@ function initScratchCard() {
 
   try {
     if (sessionStorage.getItem(KEY) === '1') cleared = true;
-  } catch {}
+  } catch { }
 
   const reveal = (burst = true) => {
     cleared = true;
@@ -826,7 +1224,7 @@ function initScratchCard() {
     if (countdownPanel) countdownPanel.hidden = false;
     try {
       sessionStorage.setItem(KEY, '1');
-    } catch {}
+    } catch { }
     if (burst) triggerScratchBurst();
   };
 
@@ -931,22 +1329,14 @@ function downloadCalendarICS() {
   const ics = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Harish & Nisha Wedding//EN',
+    'PRODID:-//Harish M & Nishanthini R Reception//EN',
     'BEGIN:VEVENT',
-    'UID:harish-nisha-wedding-2026@wedding',
-    'DTSTAMP:20260101T000000Z',
-    'DTSTART:20261225T030000Z',
-    'DTEND:20261225T073000Z',
-    'SUMMARY:Harish & Nisha Wedding Ceremony (08:30 AM IST)',
-    'LOCATION:Sree Krishna Kalyana Mandapam, Guruvayur, Thrissur, Kerala 680101',
-    'END:VEVENT',
-    'BEGIN:VEVENT',
-    'UID:harish-nisha-reception-2026@wedding',
-    'DTSTAMP:20260101T000000Z',
-    'DTSTART:20261227T133000Z',
-    'DTEND:20261227T170000Z',
-    'SUMMARY:Harish & Nisha Wedding Reception (7:00 PM IST)',
-    'LOCATION:Sree Krishna Kalyana Mandapam, Guruvayur, Thrissur, Kerala 680101',
+    'UID:harish-nishanthini-reception-2027@wedding',
+    'DTSTAMP:20261208T000000Z',
+    'DTSTART:20270214T123000Z',
+    'DTEND:20270214T163000Z',
+    'SUMMARY:Harish M & Nishanthini R Wedding Reception (6:00 PM – 10:00 PM IST)',
+    'LOCATION:Urban Green, Vijayakumar Layout Main Rd, KNG Pudur Pirivu, Thadagam Main Road, Somayampalayam, Tamil Nadu 641108',
     'END:VEVENT',
     'END:VCALENDAR',
   ].join('\r\n');
@@ -955,7 +1345,7 @@ function downloadCalendarICS() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = 'Harish-Nisha-Wedding.ics';
+  a.download = 'Harish-Nishanthini-Reception.ics';
   document.body.appendChild(a);
   a.click();
   a.remove();

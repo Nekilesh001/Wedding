@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - final
+      - final1
   workflow_dispatch:
 
 permissions:

@@ -1,35 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harish M &amp; Nisha R — Reception Invitation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Harish M &amp; Nishanthini R | Reception Invitation</title>
+  <meta name="description"
+    content="You are invited to the wedding reception of Harish M &amp; Nishanthini R on 14 February 2027 at Urban Green, KNG Pudur." />
+  <link rel="canonical" href="https://harish-nishanthini-reception.netlify.app/" />
 
-  <link rel="icon" href="./assets/images/couple.png" type="image/png" />
+  <link rel="icon" href="https://harish-nishanthini-reception.netlify.app/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180"
+    href="https://harish-nishanthini-reception.netlify.app/assets/images/apple-touch-icon.png" />
   <meta name="theme-color" content="#1a0710" />
-  <meta name="description" content="Reception Invitation of Harish M &amp; Nisha R — 14 February 2027, Urban Green, KNG Pudur, Tamil Nadu." />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Harish M &amp; Nisha R | Reception Invitation" />
-  <meta property="og:description" content="You are invited to celebrate our wedding reception on 14 February 2027 at Urban Green, KNG Pudur." />
-  <meta property="og:image" content="./assets/images/couple.png" />
+  <meta property="og:site_name" content="Harish &amp; Nishanthini" />
+  <meta property="og:title" content="Harish M &amp; Nishanthini R | Reception Invitation" />
+  <meta property="og:description"
+    content="You are invited to celebrate our wedding reception on 14 February 2027 at Urban Green, KNG Pudur." />
+  <meta property="og:url" content="https://harish-nishanthini-reception.netlify.app/" />
+  <meta property="og:image" content="https://harish-nishanthini-reception.netlify.app/assets/images/og-preview.jpg" />
+  <meta property="og:image:secure_url"
+    content="https://harish-nishanthini-reception.netlify.app/assets/images/og-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Harish and Nishanthini wedding reception invitation" />
+  <meta property="og:locale" content="en_IN" />
 
-  <!-- Google Fonts -->
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Harish M &amp; Nishanthini R | Reception Invitation" />
+  <meta name="twitter:description"
+    content="You are invited to celebrate our wedding reception on 14 February 2027 at Urban Green, KNG Pudur." />
+  <meta name="twitter:image" content="https://harish-nishanthini-reception.netlify.app/assets/images/og-preview.jpg" />
+
+  <!-- Google Fonts & Critical Preloads -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" />
+  <link rel="preload" as="image" href="./assets/images/og-preview.jpg" />
   <link
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
+
+  <!-- Inline Critical Loader Styles (renders before external CSS/JS) -->
+  <style>
+    .site-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 42%, #4a0b12 0%, #2d050a 45%, #160205 80%, #0d0103 100%);
+      color: #f5e6d3;
+      transition: opacity 0.6s ease;
+      overflow: hidden;
+    }
+
+    .site-loader.is-fading {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .loader-glitter {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .loader-dot {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: #ffe58a;
+      box-shadow: 0 0 8px rgba(255, 229, 138, 0.85);
+      animation: loaderTwinkle 2.6s ease-in-out infinite;
+    }
+
+    .loader-dot:nth-child(1) {
+      top: 18%;
+      left: 22%;
+      animation-delay: 0s;
+    }
+
+    .loader-dot:nth-child(2) {
+      top: 26%;
+      left: 74%;
+      animation-delay: 0.4s;
+      width: 4px;
+      height: 4px;
+    }
+
+    .loader-dot:nth-child(3) {
+      top: 38%;
+      left: 16%;
+      animation-delay: 0.9s;
+    }
+
+    .loader-dot:nth-child(4) {
+      top: 34%;
+      left: 82%;
+      animation-delay: 1.3s;
+    }
+
+    .loader-dot:nth-child(5) {
+      top: 64%;
+      left: 26%;
+      animation-delay: 0.6s;
+      width: 4px;
+      height: 4px;
+    }
+
+    .loader-dot:nth-child(6) {
+      top: 70%;
+      left: 72%;
+      animation-delay: 1.1s;
+    }
+
+    .loader-dot:nth-child(7) {
+      top: 78%;
+      left: 42%;
+      animation-delay: 1.6s;
+    }
+
+    .loader-dot:nth-child(8) {
+      top: 22%;
+      left: 52%;
+      animation-delay: 0.2s;
+    }
+
+    @keyframes loaderTwinkle {
+
+      0%,
+      100% {
+        opacity: 0.22;
+        transform: scale(0.85);
+      }
+
+      50% {
+        opacity: 0.95;
+        transform: scale(1.25);
+      }
+    }
+
+    .loader-monogram {
+      position: relative;
+      margin: 0 0 0.75rem;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(2.4rem, 7vw, 3.3rem);
+      letter-spacing: 0.08em;
+      color: #e9cf7a;
+      text-shadow: 0 0 24px rgba(255, 229, 138, 0.5);
+    }
+
+    .loader-label {
+      position: relative;
+      margin: 0 0 1.4rem;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 0.68rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(245, 230, 211, 0.85);
+    }
+
+    .loader-track {
+      position: relative;
+      width: min(220px, 60vw);
+      height: 2px;
+      border-radius: 999px;
+      background: rgba(233, 207, 122, 0.18);
+      overflow: hidden;
+    }
+
+    .loader-bar {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #e9cf7a, #ffe58a);
+      box-shadow: 0 0 10px rgba(255, 229, 138, 0.65);
+      transition: width 0.25s ease-out;
+    }
+
+    .noscript-box {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+      background: #1a0710;
+      color: #f5e6d3;
+      font-family: Georgia, serif;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .loader-dot {
+        animation: none;
+        opacity: 0.5;
+      }
+    }
+  </style>
 
   <!-- Font Awesome 6.4.0 -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
   <!-- GSAP 3.12.2 + ScrollTrigger + MotionPathPlugin -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
@@ -39,7 +226,34 @@
   <link rel="stylesheet" href="./style.css" />
   <script src="./script.js" defer></script>
 </head>
+
 <body class="scroll-locked">
+  <!-- Instant Inline Loader -->
+  <div id="site-loader" class="site-loader">
+    <div class="loader-glitter" aria-hidden="true">
+      <span class="loader-dot"></span>
+      <span class="loader-dot"></span>
+      <span class="loader-dot"></span>
+      <span class="loader-dot"></span>
+      <span class="loader-dot"></span>
+      <span class="loader-dot"></span>
+      <span class="loader-dot"></span>
+      <span class="loader-dot"></span>
+    </div>
+    <p class="loader-monogram">H &amp; N</p>
+    <p class="loader-label" role="status" aria-live="polite">Preparing your invitation</p>
+    <div class="loader-track" aria-hidden="true">
+      <div class="loader-bar" id="loader-bar"></div>
+    </div>
+  </div>
+  <noscript>
+    <div class="noscript-box">
+      <h1>Harish M &amp; Nishanthini R — Wedding Reception</h1>
+      <p>14 February 2027 · 6:00 PM – 10:00 PM</p>
+      <p>Urban Green, Vijayakumar Layout Main Rd, KNG Pudur Pirivu, Somayampalayam, Tamil Nadu 641108</p>
+      <p>Please enable JavaScript to view this invitation.</p>
+    </div>
+  </noscript>
   <!-- Fixed Velvet-Maroon Atmosphere (No stripes, smooth deep velvet glow + grain) -->
   <div id="velvet-backdrop" aria-hidden="true">
     <div class="velvet-glow" id="velvet-glow"></div>
@@ -84,13 +298,8 @@
 
     <!-- PART C: Stage Video (Plays Once) -->
     <div id="part-c-video" class="video-panel" hidden>
-      <video
-        id="stage-video"
-        class="stage-video"
-        muted
-        playsinline
-        preload="auto"
-      >
+      <video id="stage-video" class="stage-video" poster="./assets/images/og-preview.jpg" muted playsinline
+        webkit-playsinline="true" preload="auto">
         <source src="./assets/video/stage.webm" type="video/webm" />
         <source src="./assets/video/stage.mp4" type="video/mp4" />
       </video>
@@ -101,14 +310,8 @@
   <main id="main-page" class="main-page" hidden>
     <!-- Curved Dashed Sparkle Path (SVG + GSAP MotionPath dot) -->
     <svg class="sparkle-arc-svg" viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true">
-      <path
-        id="sparkle-arc-path"
-        d="M -40 360 Q 400 40 840 320"
-        fill="none"
-        stroke="rgba(233, 207, 122, 0.25)"
-        stroke-width="1.5"
-        stroke-dasharray="6 10"
-      />
+      <path id="sparkle-arc-path" d="M -40 360 Q 400 40 840 320" fill="none" stroke="rgba(233, 207, 122, 0.25)"
+        stroke-width="1.5" stroke-dasharray="6 10" />
       <circle id="sparkle-arc-dot" r="4" fill="#ffe58a" />
     </svg>
 
@@ -125,13 +328,8 @@
               <p class="card-date-main" id="card-date-main"></p>
               <p class="card-date-sub" id="card-date-sub"></p>
             </div>
-            <canvas
-              id="scratch-canvas"
-              class="scratch-canvas"
-              width="360"
-              height="84"
-              aria-label="Scratch to reveal the wedding dates"
-            ></canvas>
+            <canvas id="scratch-canvas" class="scratch-canvas" width="360" height="84"
+              aria-label="Scratch to reveal the wedding dates"></canvas>
           </div>
           <canvas id="scratch-burst" class="scratch-burst" width="380" height="120" aria-hidden="true"></canvas>
 
@@ -168,15 +366,30 @@
     <section class="content-section" id="sec-invitation">
       <div class="reveal-block">
         <p class="invite-lead" id="invite-lead"></p>
-        <h2 class="invite-name font-italic-serif" id="bride-name"></h2>
-        <p class="invite-parents" id="bride-parents"></p>
-        <div class="gold-divider-amp" aria-hidden="true">
-          <span class="gold-line"></span>
-          <span class="font-script amp-glyph">&amp;</span>
-          <span class="gold-line"></span>
+
+        <div class="family-wishes-wrap">
+          <p class="section-kicker family-kicker" id="family-heading"></p>
+          <div class="family-grid">
+            <div class="velvet-glass family-col family-col--groom" id="groom-family-card">
+              <div class="boss-wrap" id="boss-wrap" aria-hidden="true">
+                <div class="boss-motion" id="boss-motion">
+                  <div class="boss-shadow" id="boss-shadow"></div>
+                  <picture class="boss-picture">
+                    <source id="boss-webp-src" srcset="./assets/images/boss-baby.webp" type="image/webp" />
+                    <img id="boss-img" class="boss-img" src="./assets/images/boss-baby.png" width="640" height="1093"
+                      loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                  </picture>
+                </div>
+              </div>
+              <h3 class="family-col-title font-italic-serif" id="groom-family-label"></h3>
+              <ul class="family-list" id="groom-family-list"></ul>
+            </div>
+            <div class="velvet-glass family-col">
+              <h3 class="family-col-title font-italic-serif" id="bride-family-label"></h3>
+              <ul class="family-list" id="bride-family-list"></ul>
+            </div>
+          </div>
         </div>
-        <h2 class="invite-name font-italic-serif" id="groom-name"></h2>
-        <p class="invite-parents" id="groom-parents"></p>
       </div>
     </section>
 
@@ -195,7 +408,8 @@
         <p class="section-kicker">DIRECTIONS</p>
         <h2 class="section-title">Location</h2>
         <div class="velvet-glass location-card">
-          <a id="loc-map-preview" href="#" target="_blank" rel="noopener noreferrer" class="map-placeholder" style="display:flex;text-decoration:none;">
+          <a id="loc-map-preview" href="#" target="_blank" rel="noopener noreferrer" class="map-placeholder"
+            style="display:flex;text-decoration:none;">
             <div class="map-grid" aria-hidden="true"></div>
             <i class="fa-solid fa-location-dot map-pin" aria-hidden="true"></i>
             <p class="map-label">KNG Pudur, Somayampalayam, Tamil Nadu</p>
@@ -225,11 +439,12 @@
     <!-- 5. FOOTER -->
     <footer class="content-section footer-section" id="sec-footer">
       <div class="reveal-block">
-        <p class="section-kicker">DRESS CODE</p>
-        <p class="dress-text" id="dress-text"></p>
-        <div class="gold-line-center" aria-hidden="true"></div>
         <p class="closing-line" id="closing-line"></p>
         <p class="closing-names font-italic-serif" id="closing-names"></p>
+        <div class="contact-block">
+          <p class="section-kicker contact-kicker">CONTACT</p>
+          <div id="contact-row" class="contact-row"></div>
+        </div>
         <div class="footer-actions">
           <a id="whatsapp-share" href="#" target="_blank" rel="noopener noreferrer" class="btn-gold-pill">
             <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
@@ -239,23 +454,28 @@
             <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Replay intro
           </button>
         </div>
+        <p class="music-credit" id="music-credit" hidden></p>
       </div>
     </footer>
   </main>
 
   <audio id="bg-music" loop preload="none"></audio>
 
-  <button id="music-toggle" class="music-btn" type="button" aria-label="Toggle background music" aria-pressed="false">
-    <svg id="music-icon-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <button id="music-toggle" class="music-btn" type="button" aria-label="Toggle background music" aria-pressed="false"
+    hidden>
+    <svg id="music-icon-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
       <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
       <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
     </svg>
-    <svg id="music-icon-off" class="is-hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <svg id="music-icon-off" class="is-hidden" width="20" height="20" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
       <line x1="23" y1="9" x2="17" y2="15"></line>
       <line x1="17" y1="9" x2="23" y2="15"></line>
     </svg>
   </button>
 </body>
+
 </html>
